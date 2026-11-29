@@ -1,0 +1,12 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: illustration-story. Asset type: square hero illustration for Justice: What's the Right Thing to Do? by Michael J. Sandel. Input image role: the supplied spaced-review.webp is a STYLE REFERENCE ONLY; match its warm matte gouache, paper texture, restrained pencil marks and soft daylight, without copying its people or desk. Subject: a small, diverse group of five ordinary adult citizens sitting in a loose semicircle on simple wooden chairs in a quiet public courtyard, thoughtfully discussing a shared civic question. One adult gently gestures with an open hand while the others listen; give all people equal visual importance. A modest unoccupied wooden bench and one olive tree suggest shared public space. One coherent scene, balanced square composition, generous warm ivory negative space, natural believable hands and faces, calm respectful disagreement rather than a celebration or courtroom. No judge, robes, gavels, flags, placards, books, symbols, scales, lettering or portrait likeness. Keep all figures well inside the edges. This is an imagined civic discussion, not a depiction of a documented event.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/spaced-review.webp",
+      "role": "Style reference only; inspected before generation"
+    }
+  ],
+  "asset": "image.png"
+}
