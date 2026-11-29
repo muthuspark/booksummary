@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **896**.
+Total books summarized: **897**.
 
-Books planned: **50**. Total tracked: **946**.
+Books planned: **49**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,14 +881,14 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (50)
+## Books to Summarize (49)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
 ### Astronomy and Space (5)
 
 - [x] [A Brief History of Time by Stephen Hawking](content/posts/astronomy_and_space/a-brief-history-of-time/index.md)
-- [ ] Cosmos by Carl Sagan
+- [x] [Cosmos by Carl Sagan](content/posts/astronomy_and_space/cosmos/index.md)
 - [x] [Packing for Mars by Mary Roach](content/posts/astronomy_and_space/packing-for-mars/index.md)
 - [ ] The End of Everything (Astrophysically Speaking) by Katie Mack
 - [ ] The Planets by Dava Sobel
