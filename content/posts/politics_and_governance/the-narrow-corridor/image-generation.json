@@ -1,0 +1,14 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen (built-in)",
+  "use_case": "illustration-story",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: illustration-story. Asset type: square hero illustration for The Narrow Corridor by Daron Acemoglu and James A. Robinson. Input image role: the supplied spaced-review.webp is ONLY a style reference for gouache medium, palette, paper texture and soft light; do not reuse its people, desk, setting or triptych. Create one coherent symbolic civic scene: a narrow sunlit pedestrian passage opening into a modest public square, with a sturdy ochre civic building on the left and a small group of five ordinary adult citizens gathered in discussion beside an olive tree on the right. Two citizens walk together through the passage toward the square. The architecture and people should have equal visual presence, expressing capable public institutions alongside active civic participation. Contemporary ordinary clothing, varied adult ages and skin tones, simple believable anatomy. Quiet hopeful mood without triumphalism. No flags, weapons, protest slogans, lettering, scales, chains, fantasy monsters, or identifiable real people. This is an invented visual metaphor, not a historical event. Balanced 1024-by-1024 square composition, important subjects away from edges, generous ivory breathing room, restrained detail readable as a thumbnail.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/spaced-review.webp",
+      "role": "Style reference only; inspected before generation."
+    }
+  ],
+  "output": "image.png",
+  "description": "Invented civic scene with a narrow passage, public building, and adults in discussion; a visual metaphor rather than a documented event."
+}
