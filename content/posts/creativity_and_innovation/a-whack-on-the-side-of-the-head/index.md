@@ -9,6 +9,12 @@ authors: ["Roger von Oech"]
 
 # Unleashing Your Creative Whack: A Summary of "A Whack on the Side of the Head"
 
+## a whack on the side of the head summary
+
+Roger von Oech's *A Whack on the Side of the Head* explains how to challenge habits that limit creative thinking. The book identifies ten mental locks, including the belief that a problem has only one right answer.
+
+Source: [Book description for A Whack on the Side of the Head](https://books.google.com/books?id=hOVOAAAAMAAJ).
+
 Roger von Oech's "A Whack on the Side of the Head" isn't just a book about creativity; it's a guide to unlocking your creative potential to improve every aspect of your life.  It argues that creativity isn't a mystical gift bestowed upon a select few, but a skill that can be learned and honed through specific strategies and exercises. The book challenges conventional thinking and encourages a playful, exploratory approach to problem-solving and idea generation.
 
 

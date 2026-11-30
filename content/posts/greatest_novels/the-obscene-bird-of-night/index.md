@@ -54,6 +54,8 @@ Another thread centers on Iris Mateluna, an orphan girl whose supposed pregnancy
 
 ## The imbunche and the ending
 
+The La Rinconada story also reaches a destructive end. Boy discovers the outside world and learns what his father's arrangement concealed. Jerónimo later dies at the estate. Boy asks Dr. Azula to remove his painful memories through surgery. David Auerbach's [account of the novel](https://www.waggish.org/2003/the-obscene-bird-of-night-jose-donoso/) traces these events. Read alongside Mudito's fate, this ending suggests that the estate cannot keep its promise of safety: preserving Boy's enclosed world now requires damage to his own mind.
+
 The **imbunche** is a figure from Chilean folklore: a human being twisted and closed up by witches, with the body's openings sealed. In the novel, it gives a terrifying form to the wish to escape contact with the world.
 
 Mudito's transformation moves toward this condition. He becomes ever more enclosed, dependent, and difficult to distinguish from the infant imagined by the women. Near the end, the Casa's residents are moved away. The remaining figure is enclosed in a sack and ultimately consumed in a fire. The [EBSCO literary reference account](https://www.ebsco.com/research-starters/literature-and-writing/obscene-bird-night-jose-donoso) outlines these closing events.
@@ -85,4 +87,5 @@ Donoso's disturbing insight is that control can consume the person who seeks it.
 - [Memoria Chilena, National Library of Chile: publication and critical context](https://www.memoriachilena.gob.cl/602/w3-article-94930.html).
 - [EBSCO: characters and plot outline](https://www.ebsco.com/research-starters/literature-and-writing/obscene-bird-night-jose-donoso).
 - [Daniel Yadin, Full Stop: review of the unabridged English edition](https://www.full-stop.net/2024/11/01/reviews/danielyadin/the-obscene-bird-of-night-jose-donoso/).
+- [David Auerbach, Waggish: the two storylines and their endings](https://www.waggish.org/2003/the-obscene-bird-of-night-jose-donoso/).
 - [John Caviglia: tradition, monstrosity, and isolation](https://www.cambridge.org/core/journals/pmla/article/abs/tradition-and-monstrosity-in-el-obsceno-pajaro-de-la-noche/662B768D49B464D6B5E0848D82EEC250); [Laura Judith Becerril Nava: the Henry James Sr. epigraph](https://www.scielo.org.mx/scielo.php?pid=S2007-25382020000100110&script=sci_arttext).

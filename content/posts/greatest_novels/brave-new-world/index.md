@@ -9,6 +9,12 @@ image: "image.png"
 
 # Brave New World: A Dystopian Masterpiece
 
+## summary of brave new world by aldous huxley
+
+Aldous Huxley's *Brave New World* depicts a World State that maintains social order through biological engineering, conditioning, and the drug soma. John, raised outside that society, challenges its promise of happiness because it demands the loss of freedom, deep attachment, and individual choice.
+
+Source: [Publisher's introduction to Brave New World](https://cdn.penguin.co.uk/dam-assets/books/9780099518471/9780099518471-sample.pdf).
+
 Aldous Huxley's *Brave New World*, published in 1932, remains chillingly relevant today.  This dystopian novel paints a picture of a seemingly utopian future, where technological advancements have eradicated war, poverty, and disease, but at a tremendous cost to human individuality, freedom, and genuine emotion. The narrative unfolds through the eyes of many characters whose journeys expose the flaws within this seemingly perfect society.
 
 ## The Plot: A Glimpse into a Controlled Future

@@ -9,6 +9,12 @@ authors: ["Olivia Fox Cabane"]
 
 # The Charisma Myth: Decoding the Enigma
 
+## olivia fox cabane the charisma myth summary techniques
+
+Olivia Fox Cabane's *The Charisma Myth* teaches that people can develop charisma by practicing three skills: presence, power, and warmth. One concrete presence exercise is to focus briefly on the sensations in your toes, then return your full attention to the person speaking.
+
+Source: [Publisher's excerpt from The Charisma Myth](https://cdn.penguin.co.uk/dam-assets/books/9781405990165/9781405990165-sample.pdf).
+
 Olivia Fox Cabane's "The Charisma Myth" dismantles the common misconception that charisma is an innate trait, arguing instead that it's a skill that can be learned and developed. The book presents a three-pillar model of charisma – presence, power, and warmth – and provides practical strategies to develop each. This summary focuses on the key advice and strategies offered to improve one's personal and professional life.
 
 # Presence: Commanding Attention

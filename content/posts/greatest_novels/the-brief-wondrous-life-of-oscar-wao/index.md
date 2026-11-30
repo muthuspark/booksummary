@@ -9,6 +9,12 @@ image: "image.png"
 
 # The Brief Wondrous Life of Oscar Wao: A Summary and Analysis
 
+## the brief wondrous life of oscar wao summary
+
+Junot Díaz's *The Brief Wondrous Life of Oscar Wao* follows a Dominican-American aspiring writer whose search for love intersects with his family's history of violence and exile. Oscar lives in New Jersey, and the novel connects his family's troubles to the Dominican Republic under dictator Rafael Trujillo through the idea of the curse called *fukú*.
+
+Source: [Junot Díaz's introduction to the novel](https://www.junotdiaz.com/books/the-brief-wondrous-life-of-oscar-wao/).
+
 ## The Plot: A Multigenerational Saga of Love, Loss, and the Furies
 
 "The Brief Wondrous Life of Oscar Wao" is a multigenerational saga centered around the Dominican-American Cabral family and their struggles with love, loss, and the seemingly inescapable curse of *fukú*.  The novel unfolds through interwoven narratives, primarily focusing on Oscar Wao, a nerdy, overweight, and tragically romantic Dominican-American young man obsessed with science fiction and hopelessly in love.  His story is framed by the narratives of his mother, Belicia, and his aunt, Lola, both of whom grapple with their own tumultuous lives and relationships, deeply affected by their experiences in the Dominican Republic under Trujillo's dictatorship.

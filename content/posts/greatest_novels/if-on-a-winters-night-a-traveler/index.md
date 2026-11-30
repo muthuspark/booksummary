@@ -9,6 +9,12 @@ image: "image.png"
 
 # The Meta-Narrative Maze: A Summary of "If on a winter's night a traveler"
 
+## if on a winter's night a traveler summary
+
+Italo Calvino's *If on a winter's night a traveler* follows two readers who try to finish a novel but keep encountering different, interrupted stories. The book alternates their search with ten unfinished novel openings, making the desire to keep reading part of the plot itself.
+
+Source: [Publisher's introduction to If on a Winter's Night a Traveler](https://www.penguinrandomhouse.com/books/23123/if-on-a-winters-night-a-traveler-by-italo-calvino/).
+
 Italo Calvino's *If on a winter's night a traveler* is not a conventional novel; it's a meta-novel, a work that constantly comments on the very act of storytelling and reading.  The narrative unfolds as a series of ten interrupted novels, each promising a unique plot and cast of characters, only to be abruptly cut off before resolution.  These fragmented narratives are interwoven with the story of the unnamed Reader, who becomes the central character, chasing after the completion of these elusive stories.  His pursuit constitutes the true narrative arc of the novel, reflecting upon the human desire for meaning and completion in a world that often denies it.
 
 ## The Interrupted Narratives and the Reader's Quest

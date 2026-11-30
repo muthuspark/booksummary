@@ -7,6 +7,12 @@ author: "Henry Cloud and John Townsend"
 authors: ["Henry Cloud", "John Townsend"]
 ---
 
+## cloud townsend boundaries book types of boundaries physical emotional mental spiritual
+
+Henry Cloud and John Townsend's *Boundaries* explains limits in four areas: physical contact, emotions, personal thoughts, and spiritual responsibility. For example, a physical boundary determines who may touch your body and under what conditions, while a mental boundary protects your freedom to hold your own opinions.
+
+Source: [Publisher's description of Boundaries](https://books.google.com/books/about/Boundaries.html?id=KLfSMMtx03gC).
+
 ## Understanding Boundaries: A Foundation for Healthy Living
 
 "Boundaries" by Henry Cloud and John Townsend isn't just about setting limits; it's about reclaiming your life and fostering healthy relationships. The core message revolves around recognizing your own needs and limitations, and learning to communicate them effectively to others.  The book emphasizes personal responsibility as the bedrock for setting and maintaining healthy boundaries.  Without this understanding, attempts to set boundaries will likely fail, leading to resentment and frustration.

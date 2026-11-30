@@ -9,6 +9,12 @@ authors: ["Ernest Holmes"]
 
 ## The Science of Mind: A Summary of Ernest Holmes' Key Teachings
 
+## what is the primary focus of the article regarding the science of consciousness?
+
+This article explains Ernest Holmes' spiritual view that consciousness shapes experience through thought, belief, and affirmative prayer. A concrete practice is Spiritual Mind Treatment, a form of affirmative prayer used in the Science of Mind tradition; these teachings are spiritual claims, not findings from experimental neuroscience.
+
+Source: [Centers for Spiritual Living on Science of Mind](https://csl.org/science-of-mind/).
+
 Ernest Holmes' "The Science of Mind" isn't a rigid, rule-based system but a philosophy emphasizing the power of consciousness to shape reality. It blends metaphysics, psychology, and spirituality to offer a practical approach to achieving well-being and fulfilling one's potential. The core message is that our thoughts create our experiences, and by understanding and harnessing this power, we can consciously design a more fulfilling life.
 
 ### Understanding the Mind's Power

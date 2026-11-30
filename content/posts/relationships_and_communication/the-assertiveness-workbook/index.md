@@ -7,6 +7,12 @@ author: "Randy J. Paterson"
 authors: ["Randy J. Paterson"]
 ---
 
+## the assertiveness workbook randy j. paterson book overview
+
+Randy J. Paterson's *The Assertiveness Workbook* teaches readers to express needs, set limits, and handle disagreements while respecting other people. It distinguishes four communication styles: passive, aggressive, passive-aggressive, and assertive.
+
+Source: [Randy Paterson's workbook resources](https://randypaterson.squarespace.com/assertiveness-workbook).
+
 # Understanding Assertiveness
 
 "The Assertiveness Workbook" by Randy J. Paterson provides a detailed guide to understanding and developing assertiveness.  It moves beyond simply defining assertiveness as a midpoint between aggression and passivity.  Instead, it emphasizes assertiveness as a skill set requiring conscious effort and practice. The book highlights that assertiveness isn't about being rude or demanding, but about confidently expressing your needs, opinions, and feelings while respecting the rights of others.  It's about achieving a healthy balance in interpersonal interactions.

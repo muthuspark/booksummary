@@ -9,6 +9,12 @@ authors: ["Ram Dass"]
 
 ## Be Here Now: A Summary and Actionable Insights
 
+## be here now ram dass key concepts summary
+
+Ram Dass' *Be Here Now* teaches present-moment awareness, release from attachment to the ego, and love expressed through service. Published in 1971, the book combines his spiritual journey with teachings and practices such as meditation and yoga.
+
+Sources: [Ram Dass on being here now](https://www.ramdass.org/what-does-it-mean-to-be-here-now/) and [the origin of the book](https://www.ramdass.org/origin-be-here-now/).
+
 "Be Here Now," Ram Dass' seminal work, isn't a step-by-step guide; it's a spiritual awakening documented through a blend of personal anecdotes, Eastern philosophy, and practical advice for navigating the complexities of modern life.  Its core message revolves around cultivating presence, self-awareness, and a deeper connection with both oneself and the universe.  It encourages a radical shift in perspective, moving away from ego-driven pursuits towards a life rooted in love, compassion, and spiritual growth.
 
 ### The Importance of Presence

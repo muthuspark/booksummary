@@ -9,6 +9,12 @@ image: "image.png"
 
 # Never Let Me Go: A Summary and Analysis
 
+## never let me go by kazuo ishiguro summary
+
+Kazuo Ishiguro's *Never Let Me Go* follows Kathy, Ruth, and Tommy as they grow up and confront their fate as clones created for organ donation. Kathy narrates the story while working as a carer, which means supporting donors through their recovery rather than donating organs herself at that stage.
+
+Source: [Publisher's reading guide to Never Let Me Go](https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro/readers-guide).
+
 ## The Plot: A Life Predetermined
 
 Kazuo Ishiguro's *Never Let Me Go* unfolds in a subtly dystopian England, where the narrative centers around three students, Kathy, Ruth, and Tommy, raised at Hailsham, a seemingly idyllic boarding school.  The children are unaware of the unsettling truth: they are clones, created specifically to provide organs for ailing individuals. Their entire lives are orchestrated, with their childhoods, adolescence, and ultimately, their “carerships” (a euphemism for donating their organs until death) carefully planned and controlled.
