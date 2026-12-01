@@ -1,0 +1,12 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: stylized-concept. Asset type: square hero illustration for The Joy of x by Steven Strogatz. Input image 1 is a STYLE REFERENCE ONLY: match its warm gouache medium, matte paper, muted palette, soft light and quiet visual density; do not copy its person, desk, or setting. Create a new composition: a gently curving garden path made of simple square ochre paving stones, beginning with a small neat arrangement of smooth counting pebbles in the foreground and leading toward an elegant large sage-green paper Möbius loop sculpture on a low natural-wood plinth. The loop is the focal point, recognizably one wide strip joined with a half twist, with an open central space. A quiet olive shrub and warm ivory open background suggest a garden for exploring mathematical ideas. A few foreground stones form a simple rectangular array, all clearly separated. No people, equations, numbers, lettering, charts, arrows or decorative mathematical symbols. Balanced square composition, generous margins, objects safely inside edges, minimum 1024 by 1024 pixels. This is an imaginative visual metaphor for mathematical exploration, not an event or book cover.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/spaced-review.webp",
+      "role": "style reference only"
+    }
+  ],
+  "asset": "image.png"
+}

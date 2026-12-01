@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **902**.
+Total books summarized: **903**.
 
-Books planned: **44**. Total tracked: **946**.
+Books planned: **43**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (44)
+## Books to Summarize (43)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -929,7 +929,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 
 - [x] [How Not to Be Wrong by Jordan Ellenberg](content/posts/mathematics_and_statistics/how-not-to-be-wrong/index.md)
 - [x] [The Art of Statistics by David Spiegelhalter](content/posts/mathematics_and_statistics/the-art-of-statistics/index.md)
-- [ ] The Joy of x by Steven Strogatz
+- [x] [The Joy of x by Steven Strogatz](content/posts/mathematics_and_statistics/the-joy-of-x/index.md)
 - [x] [The Lady Tasting Tea by David Salsburg](content/posts/mathematics_and_statistics/the-lady-tasting-tea/index.md)
 - [x] [The Signal and the Noise by Nate Silver](content/posts/mathematics_and_statistics/the-signal-and-the-noise/index.md)
 
