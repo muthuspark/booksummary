@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **901**.
+Total books summarized: **902**.
 
-Books planned: **45**. Total tracked: **946**.
+Books planned: **44**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (45)
+## Books to Summarize (44)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -913,7 +913,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 
 - [ ] Annals of the Former World by John McPhee
 - [x] [Prisoners of Geography by Tim Marshall](content/posts/earth_science_and_geography/prisoners-of-geography/index.md)
-- [ ] The Invention of Nature by Andrea Wulf
+- [x] [The Invention of Nature by Andrea Wulf](content/posts/earth_science_and_geography/the-invention-of-nature/index.md)
 - [x] [The Map That Changed the World by Simon Winchester](content/posts/earth_science_and_geography/the-map-that-changed-the-world/index.md)
 - [x] [The Story of Earth by Robert M. Hazen](content/posts/earth_science_and_geography/the-story-of-earth/index.md)
 
