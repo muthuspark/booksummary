@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **903**.
+Total books summarized: **904**.
 
-Books planned: **43**. Total tracked: **946**.
+Books planned: **42**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (43)
+## Books to Summarize (42)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -975,7 +975,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 
 ### Sociology and Anthropology (5)
 
-- [ ] Debt: The First 5,000 Years by David Graeber
+- [x] [Debt: The First 5,000 Years by David Graeber](content/posts/sociology_and_anthropology/debt-the-first-5-000-years/index.md)
 - [x] [Evicted by Matthew Desmond](content/posts/sociology_and_anthropology/evicted/index.md)
 - [x] [The Presentation of Self in Everyday Life by Erving Goffman](content/posts/sociology_and_anthropology/the-presentation-of-self-in-everyday-life/index.md)
 - [x] [The Sociological Imagination by C. Wright Mills](content/posts/sociology_and_anthropology/the-sociological-imagination/index.md)
