@@ -1,0 +1,14 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen (built-in)",
+  "use_case": "historical-scene",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: historical-scene. Asset type: square hero illustration for SPQR: A History of Ancient Rome by Mary Beard. Input image: the provided spaced-review.webp is a STYLE REFERENCE ONLY; match its gouache medium, warm paper, muted palette, soft lighting and restrained visual density. Create a completely new subject and composition. Scene: an imagined everyday street at the edge of a Roman forum during the early imperial period. Focal point: three believable adult townspeople in simple historically appropriate wool tunics and a modest draped mantle, conversing beside a low stone counter with two terracotta vessels. Include a woman and men with varied Mediterranean complexions, natural hands and quiet expressions. Behind them, a restrained view of a pale stone colonnade and warm ochre tiled roofs suggests the civic city, without identifying a specific monument. The scene should express Rome as both public institutions and ordinary people. No emperor portrait, no battle, no triumphal spectacle, no modern objects, no modern clothing, no fantasy armor, no writing or inscriptions. This is an interpretive historical illustration, not a reconstruction of a documented event. Balanced square composition, generous breathing room, important forms comfortably inside the edges, clear at thumbnail size. Render a finished 1024 by 1024 or larger square illustration.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/spaced-review.webp",
+      "role": "style reference only"
+    }
+  ],
+  "asset": "image.png",
+  "interpretation": "Imagined everyday Roman scene, not a documented event or identifiable historical people."
+}
