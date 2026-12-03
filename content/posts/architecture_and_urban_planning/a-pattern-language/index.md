@@ -21,7 +21,7 @@ The book contains 253 patterns. Each identifies a recurring problem, discusses i
 
 A pattern specifies relationships rather than a finished object. It might explain how a sitting place should relate to a window without prescribing one standardized chair, window, or room. That distinction permits adaptation while preserving the underlying purpose.
 
-The authors also mark patterns with differing degrees of confidence, using two, one, or no asterisks. These marks express their judgment about the strength of a proposal; they are not independent certifications. The format invites readers to examine the reasoning and modify the solution. See the book's [guide to reading patterns](https://www.patternlanguageindex.com/patterns/a-guide-to-reading-patterns), reproduced in an online excerpt collection.
+The authors also mark each pattern with their degree of confidence in its solution. Two asterisks indicate the strongest confidence, one indicates less confidence, and no asterisks indicate the least. These marks express the authors' judgment, not an independent certification. Read the reasoning as well as the rating before applying a pattern. The format invites readers to judge and modify the solution. See the book's [guide to reading patterns](https://www.patternlanguageindex.com/patterns/a-guide-to-reading-patterns), reproduced in an online excerpt collection.
 
 ## Why the connections matter
 
@@ -30,6 +30,10 @@ The patterns form a language because they work together. Large patterns establis
 The sequence moves through three scales: towns, buildings, and construction. Reading across them prevents a familiar mistake: improving one object while damaging the setting that makes it useful. An attractive building can still create a hostile street; a generous room can still lack anywhere comfortable to sit.
 
 The authors present this as one possible language, open to revision. Their [introductory discussion](https://www.patternlanguageindex.com/understanding-a-pattern-language) describes patterns as hypotheses and encourages readers to construct a language suited to their own project. The method asks for coherent relationships across scales, while leaving room for local judgment.
+
+The connections also guide change over time. In their [summary of the language](https://www.patternlanguage.com/apl/aplsummary.htm), the authors explain that town-scale patterns develop gradually. Each smaller project should help form the larger setting. A neighborhood does not need to be rebuilt all at once for the language to matter.
+
+For an illustrative example, imagine several owners improving properties beside a shared green at different times. Each project could preserve a walking route and place entrances toward the green. The projects would then strengthen the same public space. This is a suggested application, not a case study from the book. It shows why choosing a pattern involves asking what a change contributes beyond its own boundary.
 
 ### How to choose patterns for a project
 
@@ -97,4 +101,5 @@ There is also a practical gap between having a shared vocabulary and having powe
 - [Oxford University Press: A Pattern Language](https://www.oup.com.au/books/general-interest/art-technology/9780195019193) — publication details, scope, and central argument.
 - [PatternLanguage.com: the authors' book listing](https://www.patternlanguage.com/) — full authorship and contributor credits.
 - [PatternLanguage.com: A Just So Story](https://www.patternlanguage.com/patterns/justsostory.html) — the team's explanation of patterns, combinations, and adaptation to context.
+- [PatternLanguage.com: Summary of the Pattern Language](https://www.patternlanguage.com/apl/aplsummary.htm) — the authors' account of gradual growth and the relationship between towns, buildings, and construction.
 - [A Pattern Language Index](https://www.patternlanguageindex.com/) — a reader-maintained collection of book excerpts; the introduction and individual patterns consulted are linked beside their discussion above. Its pattern pages omit the book's longer background-and-research sections.
