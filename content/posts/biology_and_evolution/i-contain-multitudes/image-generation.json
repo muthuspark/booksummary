@@ -1,0 +1,13 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen (built-in)",
+  "use_case": "scientific-educational",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/spaced-review.webp",
+      "role": "style reference only"
+    }
+  ],
+  "prompt": "Create a finished illustration for a public book-summary library for adult\nreaders. Use a calm, contemporary illustrated-book style: hand-painted gouache,\nsoft matte pigment, restrained pencil details, and a subtle warm ivory paper\ntexture. Use a consistent palette of muted sage and olive green, warm ochre,\nnatural wood brown, and warm ivory, with dark brown or charcoal details. Keep\nsaturation restrained and lighting soft and natural. Give the scene generous\nbreathing room, a clear focal point, and simple, recognizable forms that remain\nreadable on a phone. When people are relevant, depict believable adults with\nnatural proportions, respectful expressions, and ordinary clothing. Use the same\nmedium, palette, texture, and level of detail across the illustration. Avoid\nphotorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines,\nchildish clipart, ornamental clutter, and a different art style in each panel.\nNo readable text, captions, logos, watermarks, fake book covers, or invented\nauthor portraits. Keep all explanations and essential labels outside the\ngenerated image.\n\nUse case: scientific-educational. Asset type: square book-summary hero, 1024 by 1024 or larger. Input image: the attached spaced-review.webp is a STYLE REFERENCE ONLY; match its gouache medium, restrained palette, paper texture, soft light, and visual density. Do not copy its person, desk, setting, or panel layout. Subject: a Hawaiian bobtail squid and its bacterial partners, a central example in Ed Yong’s I Contain Multitudes. Show one small, believable bobtail squid with rounded mantle, two side fins, two large eyes and a modest cluster of short arms, hovering over a quiet sandy seabed in muted sage water. Use a gentle warm ivory glow beneath the mantle as a subtle symbol of its bacterial light organ; no neon or theatrical beams. At upper right, include one generous circular magnified vignette containing a few simple rod-shaped bacteria in warm ochre and olive, clearly a conceptual enlargement rather than giant organisms in the ocean. The squid remains the dominant focal point. Balanced square composition, generous ivory breathing room, all important elements inset from edges. This is a conceptual natural-history illustration, not a measured anatomical diagram. No anatomical cutaway, no labels, no arrows, no lettering, no other animals, no decorative framing.",
+  "output": "image.png"
+}
