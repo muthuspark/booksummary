@@ -13,6 +13,8 @@ image: "image.png"
 
 A **pattern language** is a set of connected solutions to recurring design problems. Each pattern describes a useful relationship, such as a gradual transition from street to home. The language lets people combine these relationships into a design suited to their place. It does not require every building to look the same. The authors explain this distinction in [A Just So Story](https://www.patternlanguage.com/patterns/justsostory.html).
 
+The word “language” is an analogy: patterns act like words that can form many different designs. The idea also reached software design. In their [account of the book's reception](https://www.patternlanguage.com/patterns/justsostory.html), the authors recall programmers finding it useful for thinking about recurring problems and reusable code. The book itself concerns physical places. Its broader lesson is a way to share design knowledge: name a recurring problem, explain a useful response, and show how that response connects to others.
+
 Naming these relationships makes practical knowledge easier to remember, discuss, and combine. Instead of beginning with an impressive exterior and fitting life inside it, the authors ask how buildings and settlements can support ordinary human activities. The [publisher's description](https://www.oup.com.au/books/general-interest/art-technology/9780195019193) makes clear that this is both a design handbook and a proposal to give residents a larger role in design.
 
 ## What makes a pattern different from a design tip
@@ -100,6 +102,6 @@ There is also a practical gap between having a shared vocabulary and having powe
 
 - [Oxford University Press: A Pattern Language](https://www.oup.com.au/books/general-interest/art-technology/9780195019193) — publication details, scope, and central argument.
 - [PatternLanguage.com: the authors' book listing](https://www.patternlanguage.com/) — full authorship and contributor credits.
-- [PatternLanguage.com: A Just So Story](https://www.patternlanguage.com/patterns/justsostory.html) — the team's explanation of patterns, combinations, and adaptation to context.
+- [PatternLanguage.com: A Just So Story](https://www.patternlanguage.com/patterns/justsostory.html) — the team's explanation of patterns, combinations, adaptation to context, and the book's reception among programmers.
 - [PatternLanguage.com: Summary of the Pattern Language](https://www.patternlanguage.com/apl/aplsummary.htm) — the authors' account of gradual growth and the relationship between towns, buildings, and construction.
 - [A Pattern Language Index](https://www.patternlanguageindex.com/) — a reader-maintained collection of book excerpts; the introduction and individual patterns consulted are linked beside their discussion above. Its pattern pages omit the book's longer background-and-research sections.
