@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **912**.
+Total books summarized: **913**.
 
-Books planned: **34**. Total tracked: **946**.
+Books planned: **33**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (34)
+## Books to Summarize (33)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -1019,7 +1019,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 - [x] [Musicophilia by Oliver Sacks](content/posts/music_and_sound/musicophilia/index.md)
 - [x] [The Music Instinct by Philip Ball](content/posts/music_and_sound/the-music-instinct/index.md)
 - [x] [The Rest Is Noise by Alex Ross](content/posts/music_and_sound/the-rest-is-noise/index.md)
-- [ ] This Is Your Brain on Music by Daniel J. Levitin
+- [x] [This Is Your Brain on Music by Daniel J. Levitin](content/posts/music_and_sound/this-is-your-brain-on-music/index.md)
 
 ### Food and Agriculture (5)
 
