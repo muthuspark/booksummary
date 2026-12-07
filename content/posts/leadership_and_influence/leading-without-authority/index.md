@@ -1,7 +1,7 @@
 ---
 title: "Leading Without Authority by Keith Ferrazzi"
 categories: [ "Leadership And Influence" ]
-description: "How the new power of co-elevation can break down silos"
+description: "Summary of Keith Ferrazzi's Leading Without Authority: co-elevation, trust, networking, communication, handling conflict, and key actions."
 image: 'image.png'
 author: "Keith Ferrazzi"
 authors: ["Keith Ferrazzi"]

@@ -52,10 +52,10 @@ a:hover,
 }
 body { font-kerning: normal; font-optical-sizing: auto; }
 main :is(h1, h2, h3, h4, h5, h6) { font-family: var(--font-family-heading); font-weight: 400; text-wrap: balance; overflow-wrap: break-word; }
-main > h1, .post-header h1 { font-size: var(--heading-large); line-height: 1.15; letter-spacing: 0; margin: 1rem 0; }
-.post-header { display: grid; gap: .75rem; margin: 1rem 0 2rem; }
-.post-header h1, .post-header p { margin: 0; }
-.post-header p { line-height: 1.6; max-width: var(--reading-measure); text-wrap: pretty; }
+main > h1, .post-header h1, .page-header h1 { font-size: var(--heading-large); line-height: 1.15; letter-spacing: 0; margin: 1rem 0; }
+.post-header, .page-header { display: grid; gap: .75rem; margin: 1rem 0 2rem; }
+.post-header h1, .post-header p, .page-header h1, .page-header p { margin: 0; }
+.post-header p, .page-header p { line-height: 1.6; max-width: var(--reading-measure); text-wrap: pretty; }
 .post-header .text-muted { font-size: var(--text-secondary); }
 .post-header .terms-list { padding-bottom: 0; }
 .post-header + .article-body > :first-child { margin-top: 0; }

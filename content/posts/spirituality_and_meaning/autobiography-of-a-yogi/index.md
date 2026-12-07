@@ -1,7 +1,7 @@
 ---
 title: "Autobiography of a Yogi by Paramahansa Yogananda"
 categories: [ "Spirituality And Meaning" ]
-description: "A spiritual master's extraordinary journey"
+description: "Summary of Paramahansa Yogananda's Autobiography of a Yogi: Kriya Yoga, meditation, devotion, self-realization, service, and lessons from masters."
 image: 'image.png'
 author: "Paramahansa Yogananda"
 authors: ["Paramahansa Yogananda"]

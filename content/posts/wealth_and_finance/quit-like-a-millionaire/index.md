@@ -1,7 +1,7 @@
 ---
 title: "Quit Like a Millionaire by Kristy Shen and Bryce Leung"
 categories: [ "Wealth And Finance" ]
-description: "No luck required guide to financial independence"
+description: "Summary of Kristy Shen and Bryce Leung's Quit Like a Millionaire: the FIRE strategy, steps toward financial independence, and common challenges."
 image: 'image.png'
 author: "Kristy Shen and Bryce Leung"
 authors: ["Kristy Shen", "Bryce Leung"]

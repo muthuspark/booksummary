@@ -2,30 +2,31 @@
 <header class="post-header">
 <h1>{{ .Title }}</h1>
 {{ partial "terms.html" (dict "taxonomy" "categories" "page" .) }}
-<p class="text-muted">{{ partial "author-links.html" . }} · {{ .ReadingTime }} min read</p>
+<p class="text-muted">{{ partial "author-links.html" . }} · {{ .ReadingTime }} min read{{ if not .Lastmod.IsZero }} · Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "January 2, 2006" }}</time>{{ end }}</p>
 <p>{{ .Description }}</p>
 </header>
 <article class="article-body">
 {{ if not (strings.Contains .RawContent "![](./image.png)") }}
 {{ with .Resources.GetMatch (.Params.image | default "image.png") }}
 {{ $image := . }}
-{{ if $.Params.image_caption }}
-  {{ $width := math.Min .Width 1600 | int }}
-  {{ $hero := .Resize (printf "%dx webp q85" $width) }}
-  {{ $sources := slice }}
-  {{ range slice 480 800 1200 }}
-    {{ if lt . $width }}
-      {{ $variant := $image.Resize (printf "%dx webp q85" .) }}
-      {{ $sources = $sources | append (printf "%s %dw" $variant.RelPermalink .) }}
-    {{ end }}
+{{ $width := math.Min .Width 1600 | int }}
+{{ $hero := .Resize (printf "%dx webp q85" $width) }}
+{{ $sources := slice }}
+{{ range slice 480 800 1200 }}
+  {{ if lt . $width }}
+    {{ $variant := $image.Resize (printf "%dx webp q85" .) }}
+    {{ $sources = $sources | append (printf "%s %dw" $variant.RelPermalink .) }}
   {{ end }}
-  {{ $sources = $sources | append (printf "%s %dw" $hero.RelPermalink $width) }}
+{{ end }}
+{{ $sources = $sources | append (printf "%s %dw" $hero.RelPermalink $width) }}
+{{ $img := printf `<img class="heroimage" src="%s" srcset="%s" sizes="(min-width: 1800px) 72ch, (min-width: 1400px) 60ch, (min-width: 1024px) 50ch, (max-width: 600px) calc(100vw - 2.5rem), 64ch" alt="%s" width="%d" height="%d" fetchpriority="high" decoding="async">` $hero.RelPermalink (delimit $sources ", ") ($.Params.image_alt | default (printf "Illustration for %s" $.Title) | htmlEscape) $hero.Width $hero.Height }}
+{{ if $.Params.image_caption }}
   <figure class="photo-figure hero-figure">
-    <img class="heroimage" src="{{ $hero.RelPermalink }}" srcset="{{ delimit $sources ", " }}" sizes="(min-width: 1800px) 72ch, (min-width: 1400px) 60ch, (min-width: 1024px) 50ch, (max-width: 600px) calc(100vw - 2.5rem), 64ch" alt="{{ $.Params.image_alt | default (printf "Illustration for %s" $.Title) }}" width="{{ $hero.Width }}" height="{{ $hero.Height }}" fetchpriority="high" decoding="async">
+    {{ $img | safeHTML }}
     <figcaption>{{ $.Params.image_caption | safeHTML }}</figcaption>
   </figure>
 {{ else }}
-  <img class="heroimage" src="{{ .RelPermalink }}" alt="{{ $.Params.image_alt | default (printf "Illustration for %s" $.Title) }}" width="{{ .Width }}" height="{{ .Height }}" fetchpriority="high" decoding="async">
+  {{ $img | safeHTML }}
 {{ end }}
 {{ end }}
 {{ end }}

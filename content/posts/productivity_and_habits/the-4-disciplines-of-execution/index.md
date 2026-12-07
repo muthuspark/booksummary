@@ -1,7 +1,7 @@
 ---
 title: "The 4 Disciplines of Execution by Chris McChesney, Sean Covey, and Jim Huling"
 categories: [ "Productivity And Habits" ]
-description: "Achieving your wildly important goals"
+description: "Summary of The 4 Disciplines of Execution: wildly important goals, lead and lag measures, compelling scoreboards, and a cadence of accountability."
 image: 'image.png'
 author: "Chris McChesney, Sean Covey, and Jim Huling"
 authors: ["Chris McChesney", "Sean Covey", "Jim Huling"]

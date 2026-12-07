@@ -1,4 +1,5 @@
 {{ $title := .Params.pagetitle | default (printf "%s | %s" .Title site.Title) }}
+{{ if and .IsPage (eq .Section "posts") (not .Params.pagetitle) }}{{ $title = printf "%s – Summary" .Title }}{{ end }}
 {{ $description := .Description | default site.Params.description }}
 {{ if .IsHome }}
   {{ $count := len (where site.RegularPages "Section" "posts") }}
@@ -6,7 +7,10 @@
   {{ $description = printf "Explore %d book summaries across %d categories. Discover key insights from business, psychology, classic novels, and more." $count (len site.Taxonomies.categories) }}
 {{ end }}
 {{ if and (eq .Kind "term") (eq .Data.Plural "authors") }}
-  {{ $description = printf "Explore %d book summaries by %s, including coauthored titles available on this site." (len .RegularPages) .Title }}
+  {{ $n := len .RegularPages }}
+  {{ $description = printf "Explore %d book %s by %s, including coauthored titles available on this site." $n (cond (eq $n 1) "summary" "summaries") .Title }}
+{{ else if and (eq .Kind "term") (eq .Data.Plural "categories") }}
+  {{ $description = printf "Read %d %s book summaries with key ideas and practical takeaways. Browse every title in this category." (len .RegularPages) .Title }}
 {{ else if and (eq .Kind "taxonomy") (eq .Data.Plural "authors") }}
   {{ $title = printf "Authors | %s" site.Title }}
   {{ $description = "Browse book summaries by author. Find solo and coauthored titles with summary counts for every author." }}
@@ -15,11 +19,24 @@
 {{ with .Resources.GetMatch (.Params.image | default "image.png") }}{{ $image = .Permalink }}{{ end }}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{{ $canonical := .Permalink }}
+{{ if or .IsHome (eq .Kind "term") }}
+  {{/* Same collection as catalog.html, so Hugo reuses one paginator. */}}
+  {{ $pages := .RegularPagesRecursive.ByTitle }}
+  {{ if .IsHome }}{{ $pages = where site.RegularPages "Section" "posts" }}{{ $pages = $pages.ByTitle }}{{ end }}
+  {{ $pager := .Paginate $pages }}
+  {{ if gt $pager.PageNumber 1 }}
+    {{ $canonical = $pager.URL | absURL }}
+    {{ $title = printf "%s - Page %d" $title $pager.PageNumber }}
+    {{ $description = printf "%s Page %d." $description $pager.PageNumber }}
+  {{ end }}
+{{ end }}
+{{ $noindex := and (eq .Kind "term") (eq .Data.Plural "authors") (eq (len .RegularPages) 1) }}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $description }}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="robots" content="{{ if $noindex }}noindex, follow{{ else }}index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1{{ end }}">
 <meta name="theme-color" content="#fcfcfc">
-<link rel="canonical" href="{{ .Permalink }}">
+<link rel="canonical" href="{{ $canonical }}">
 <link rel="icon" href="{{ "logo.png" | relURL }}" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,16 +57,35 @@
 <meta name="twitter:image" content="{{ $image }}">
 {{ range .AlternativeOutputFormats }}<link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ site.Title }}">
 {{ end }}
-{{ $organization := dict "@type" "Organization" "name" site.Title "url" site.Home.Permalink "logo" ("logo.png" | absURL) }}
-{{ $schema := dict "@context" "https://schema.org" "@type" "WebSite" "name" site.Title "url" site.Home.Permalink "description" site.Params.description "publisher" $organization }}
-{{ if .IsPage }}
-  {{ $author := dict "@type" "Person" "name" (.Params.author | default "Unknown") }}
-  {{ $article := dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" $description "author" $author "publisher" $organization "image" $image "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink) "articleSection" (.Params.categories | default slice) "inLanguage" "en-US" }}
-  {{ $book := dict "@context" "https://schema.org" "@type" "Book" "name" (replaceRE " by .*$" "" .Title) "author" $author "description" $description "image" $image "genre" (.Params.categories | default slice) "inLanguage" "en" }}
+{{ $home := site.Home.Permalink }}
+{{ $orgRef := dict "@id" (print $home "#org") }}
+{{ $meRef := dict "@id" (print $home "#author") }}
+{{ $organization := dict "@context" "https://schema.org" "@type" "Organization" "@id" (print $home "#org") "name" site.Title "url" $home "logo" (dict "@type" "ImageObject" "url" ("logo.png" | absURL)) }}
+{{ $person := dict "@context" "https://schema.org" "@type" "Person" "@id" (print $home "#author") "name" site.Params.author "url" ("about/" | absURL) }}
+<script type="application/ld+json">{{ $organization | jsonify | safeJS }}</script>
+<script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+{{ if .IsHome }}
+  {{ $website := dict "@context" "https://schema.org" "@type" "WebSite" "@id" (print $home "#website") "name" site.Title "url" $home "description" site.Params.description "inLanguage" "en-US" "publisher" $orgRef }}
+  <script type="application/ld+json">{{ $website | jsonify | safeJS }}</script>
+{{ else if eq .Layout "about" }}
+  {{ $about := dict "@context" "https://schema.org" "@type" "AboutPage" "name" .Title "url" .Permalink "description" $description "isPartOf" (dict "@id" (print $home "#website")) "mainEntity" $meRef }}
+  <script type="application/ld+json">{{ $about | jsonify | safeJS }}</script>
+{{ else if .IsPage }}
+  {{ $bookAuthors := slice }}
+  {{ range .Params.authors }}{{ $bookAuthors = $bookAuthors | append (dict "@type" "Person" "name" . "url" (printf "authors/%s/" (. | urlize) | absURL)) }}{{ end }}
+  {{ $book := dict "@context" "https://schema.org" "@type" "Book" "@id" (print .Permalink "#book") "name" (replaceRE " by .*$" "" .Title) "author" $bookAuthors "genre" (.Params.categories | default slice) "inLanguage" "en" }}
+  {{ $article := dict "@context" "https://schema.org" "@type" "Article" "@id" (print .Permalink "#article") "headline" .Title "description" $description "image" $image "articleSection" (.Params.categories | default slice) "inLanguage" "en-US" "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink) "about" (dict "@id" (print .Permalink "#book")) "author" $meRef "publisher" $orgRef }}
+  {{ if not .Lastmod.IsZero }}{{ $article = merge $article (dict "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")) }}{{ end }}
+  {{ $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" $home) }}
+  {{ $pos := 2 }}
+  {{ range .Params.categories }}{{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" . "item" (printf "categories/%s/" (. | urlize) | absURL)) }}{{ $pos = add $pos 1 }}{{ end }}
+  {{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" .Title) }}
   <script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
   <script type="application/ld+json">{{ $book | jsonify | safeJS }}</script>
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs | jsonify | safeJS }}</script>
 {{ else }}
-  <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+  {{ $collection := dict "@context" "https://schema.org" "@type" "CollectionPage" "@id" (print $canonical "#page") "name" .Title "url" $canonical "isPartOf" (dict "@id" (print $home "#website")) }}
+  <script type="application/ld+json">{{ $collection | jsonify | safeJS }}</script>
 {{ end }}
 {{ with site.Params.analyticsID }}
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>

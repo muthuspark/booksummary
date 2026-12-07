@@ -1,7 +1,7 @@
 ---
 title: "Diana: Her True Story by Andrew Morton"
 categories: [ "Biographies" ]
-description: "Groundbreaking biography based on Diana's personal recordings and interviews"
+description: "Summary of Andrew Morton's Diana: Her True Story: her early life, marriage to Prince Charles, bulimia, media role, and legacy."
 author: "Andrew Morton"
 authors: ["Andrew Morton"]
 image: "image.png"
