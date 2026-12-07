@@ -1,0 +1,14 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen (built-in)",
+  "use_case": "scientific-educational",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: scientific-educational. Asset type: square book-summary hero for The Planets by Dava Sobel. Input image: the provided spaced-review.webp is a STYLE REFERENCE ONLY for gouache medium, matte pigment, warm paper, muted palette, and quiet visual density. Create a completely new subject and composition: a close, thoughtful still life of a small brass-and-wood astronomical orrery in a quiet museum alcove, against warm ivory paper. The central ochre Sun and a few recognizable model worlds, including a sage Earth, a brown-banded Jupiter, and a prominent ochre Saturn with a thin flat ring, sit on fine curved brass support arms. Saturn and its rings form the clear focal point in the upper middle, with the central Sun slightly left below it; wooden circular base below. These are handmade planetary models, an illustrative metaphor for humans making sense of other worlds, not a scientific scale diagram. Keep the composition spacious and restrained, no labels, no orbit chart, no starburst, no scientific measurements, no people, no books. All model spheres remain spherical, Saturn's ring passes correctly behind and in front of the planet. Soft natural light and warm shadows. Balanced 1024 by 1024 square composition; keep the important model planets well inside all four edges.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/spaced-review.webp",
+      "role": "Style reference only; inspected before generation and supplied to the tool"
+    }
+  ],
+  "output_asset": "image.png",
+  "generated_file": "/home/leopard/.codex/generated_images/01a25044-a563-7742-afda-03f2503694a4/exec-e68f8b93-bd7f-43df-8f77-c3b9aaa51ebe.png"
+}
