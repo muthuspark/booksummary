@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **913**.
+Total books summarized: **914**.
 
-Books planned: **33**. Total tracked: **946**.
+Books planned: **32**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (33)
+## Books to Summarize (32)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -1050,7 +1050,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 - [ ] Benjamin Franklin: An American Life by Walter Isaacson
 - [x] [Letters from a Stoic by Seneca](content/posts/additional_requested_books/letters-from-a-stoic/index.md)
 - [ ] Meditations by Marcus Aurelius
-- [ ] Poor Charlie's Almanack by Charles T. Munger (edited by Peter D. Kaufman)
+- [x] [Poor Charlie's Almanack by Charles T. Munger (edited by Peter D. Kaufman)](content/posts/additional_requested_books/poor-charlie-s-almanack-by-charles-t-munger-edited/index.md)
 - [x] [The Almanack of Naval Ravikant by Eric Jorgenson](content/posts/additional_requested_books/the-almanack-of-naval-ravikant/index.md)
 - [x] [The Art of Worldly Wisdom by Baltasar Gracián](content/posts/additional_requested_books/the-art-of-worldly-wisdom/index.md)
 - [x] [The Bed of Procrustes by Nassim Nicholas Taleb](content/posts/additional_requested_books/the-bed-of-procrustes/index.md)
