@@ -1,0 +1,16 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen (built-in)",
+  "use_case": "illustration-story",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: illustration-story. Asset type: square hero for The Sixth Extinction by Elizabeth Kolbert, at least 1024 by 1024 pixels. Input image 1 is a STYLE REFERENCE ONLY: match its matte gouache medium, restrained palette, soft light and paper texture, but create an entirely new nature scene without people or furniture. Subject: a Panamanian golden frog, a small slender ochre-yellow amphibian with a few charcoal spots, resting on a damp brown stone beside a tropical forest stream. A few large muted sage leaves frame it gently, with an open, quiet, subtly misty forest in the background. The frog is the clear focal point, anatomically believable with folded hind legs and delicate front toes. Balanced square composition, generous space, important elements inset from the edges, visible pigment and pencil texture. This is an illustrative habitat scene, not a claimed observation of a surviving wild population. No scientific symbols, charts, skeletons, human hands, text, or cover design. Keep the scene simple and readable at thumbnail size.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/starting-small.webp",
+      "role": "Style reference only; inspected before generation and supplied to tool."
+    }
+  ],
+  "assets": [
+    "image.png"
+  ],
+  "generated_output": "/home/leopard/.codex/generated_images/01a2556b-0151-75e2-8709-c4b33391c7e5/exec-d018242d-7f5b-4164-9360-812e9afac535.png"
+}
