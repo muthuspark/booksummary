@@ -1,0 +1,12 @@
+{"category":"Sitemap","score":86,"url_count":1074,"valid":true,"sitemap_declared_in_robots":true,
+"composition":{"posts":917,"authors":118,"categories":37,"other":2,"tags":0,"pagination":0},
+"sample_check":{"checked":30,"status_200":30,"redirects":0,"noindex":0},
+"lastmod":{"identical_share":0.781,"most_common":"2026-10-31T12:27:02+05:30","missing":1},
+"findings":[
+{"severity":"medium","issue":"78% of lastmod values are one bulk build timestamp; use real per-page modification dates"},
+{"severity":"low","issue":"1 URL missing lastmod"},
+{"severity":"low","issue":"118 author + 37 category pages thin (<300 words) but indexable and in sitemap"},
+{"severity":"low","issue":"/page/N 301-redirects; duplicate H1 across home pagination"},
+{"severity":"info","issue":"Image sitemap optional: 917 unique hero images"},
+{"severity":"info","issue":"No priority/changefreq: good"}],
+"orphans":"none among posts (disk matches sitemap); full internal-link check limited by 100-page crawl"}

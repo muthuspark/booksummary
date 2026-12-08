@@ -1,0 +1,14 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen (built-in)",
+  "use_case": "illustration-story",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: illustration-story. Asset: square hero illustration for The Story of Art by E. H. Gombrich. The supplied reference image is a STYLE REFERENCE ONLY: match its gouache pigment, pencil details, ivory paper, soft light and visual density; do not repeat its person, desk or setting. Create a new imagined museum gallery scene, with one ordinary adult visitor seen from behind at a slight angle, quietly comparing three works: a small ancient Egyptian-style limestone relief with a single figure in profile, a modest classical stone head on a low plinth, and a framed painting of a simple landscape organized by receding paths and hills. These are invented teaching objects, not copies of particular works. Arrange all objects as a coherent quiet gallery interior, not a collage or timeline. The visitor and classical head form the focal area; the relief and landscape are secondary. Show changing ways to represent the world without implying a ladder of artistic quality. Restrained sage walls and ochre wood flooring, generous open space, no labels, signage or written marks. Balanced square composition, important objects away from crop edges. Adult proportions and unbroken anatomy. Finished image at least 1024 by 1024 pixels.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/spaced-review.webp",
+      "role": "Style reference only; inspected before generation and supplied to the tool."
+    }
+  ],
+  "output": "image.png",
+  "original_output": "/home/leopard/.codex/generated_images/01a253b3-8d8e-7693-a43b-8c3204f7978a/exec-0d05c231-2442-4856-ad5b-cabd3c6b5987.png"
+}

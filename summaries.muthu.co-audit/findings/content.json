@@ -1,0 +1,101 @@
+{
+ "content_quality_score": 68,
+ "on_page_seo_score": 74,
+ "eeat": {
+  "experience": 12,
+  "expertise": 12,
+  "authoritativeness": 11,
+  "trust": 20,
+  "total": 55
+ },
+ "ai_citation_readiness": 55,
+ "metadata_template": {
+  "site_risk": "low",
+  "templated_ratio": 0.0,
+  "templated_count": 0,
+  "shared_cta_phrases": {}
+ },
+ "content_quality_py": {
+  "samples": 6,
+  "overall_range": [
+   75,
+   90
+  ],
+  "ai_pattern_score_range": [
+   0,
+   30
+  ],
+  "thin": [
+   "american-mirror (284w)"
+  ]
+ },
+ "findings": [
+  {
+   "sev": "high",
+   "id": "sources-claim-mismatch",
+   "detail": "About claims sources on every summary; 95/942 posts have a Sources section"
+  },
+  {
+   "sev": "high",
+   "id": "two-quality-tiers",
+   "detail": "older pages generic AI phrasing, low density"
+  },
+  {
+   "sev": "high",
+   "id": "low-ctr-titles",
+   "detail": "46200 imp / 106 clicks; long truncating titles, fragment descriptions; 13 rewrites"
+  },
+  {
+   "sev": "medium",
+   "id": "count-inconsistency",
+   "detail": "916/36 homepage vs 942 posts, 1074 sitemap, 37 category URLs (TO CONFIRM)"
+  },
+  {
+   "sev": "medium",
+   "id": "thin-pages",
+   "detail": "American Mirror 284w; single-book author pages"
+  },
+  {
+   "sev": "medium",
+   "id": "anonymous-author",
+   "detail": "first-name-only author, no credentials or bylines"
+  },
+  {
+   "sev": "low",
+   "id": "brand-suffix-desc",
+   "detail": "About, /authors"
+  },
+  {
+   "sev": "low",
+   "id": "misspelling-queries",
+   "detail": "andrew norton diana"
+  }
+ ],
+ "fact_contradictions": [
+  {
+   "fact": "summary count",
+   "values": [
+    "916 (homepage)",
+    "942 post pages",
+    "1074 sitemap URLs"
+   ],
+   "status": "TO CONFIRM"
+  },
+  {
+   "fact": "categories",
+   "values": [
+    "36",
+    "37 category URLs"
+   ],
+   "status": "TO CONFIRM"
+  },
+  {
+   "fact": "sources on each summary",
+   "values": [
+    "About: yes",
+    "847/942 lack Sources"
+   ]
+  }
+ ],
+ "fix_csv": "fixes/04-titles-and-descriptions.csv"
+}

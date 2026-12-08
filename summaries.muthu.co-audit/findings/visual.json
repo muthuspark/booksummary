@@ -1,0 +1,9 @@
+{"supplementary":{"visual_mobile":{"horizontal_overflow":false,"viewport_meta":"width=device-width,initial-scale=1","body_font_px":16,"min_font_px":14,"touch_targets":{"home_links_under_48px":"102/158","article_links_under_48px":"12/20","under_24px":["article author link 100x22"]},"sandbox":true}},
+"findings":[
+{"severity":"medium","issue":"Homepage lacks search, featured books or primary CTA","page":"/"},
+{"severity":"medium","issue":"Touch targets under 48px; author link 100x22 fails WCAG 2.5.8","page":"article"},
+{"severity":"low","issue":"14-14.4px secondary text","page":"all"},
+{"severity":"low","issue":"Hero image consumes most of mobile fold on articles; '1 min read' label questionable","page":"article"},
+{"severity":"low","issue":"Narrow content column and empty margins on desktop","page":"/"},
+{"severity":"pass","issue":"No horizontal overflow, viewport meta OK, H1 visible, nav fits at 375px"}],
+"screenshots":["screenshots/home_desktop.png","screenshots/home_mobile.png","screenshots/article_desktop.png","screenshots/article_laptop.png","screenshots/article_tablet.png","screenshots/article_mobile.png"]}

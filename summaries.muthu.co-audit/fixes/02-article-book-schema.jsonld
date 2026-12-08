@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://summaries.muthu.co/posts/productivity_and_habits/the-4-disciplines-of-execution/#article",
+      "headline": "The 4 Disciplines of Execution by Chris McChesney, Sean Covey, and Jim Huling",
+      "description": "Summary of The 4 Disciplines of Execution: wildly important goals, lead and lag measures, compelling scoreboards, and a cadence of accountability.",
+      "image": "https://summaries.muthu.co/posts/productivity_and_habits/the-4-disciplines-of-execution/image.png",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://summaries.muthu.co/posts/productivity_and_habits/the-4-disciplines-of-execution/"},
+      "about": {"@id": "https://summaries.muthu.co/posts/productivity_and_habits/the-4-disciplines-of-execution/#book"},
+      "author": {"@id": "https://summaries.muthu.co/#author"},
+      "publisher": {"@id": "https://summaries.muthu.co/#org"}
+    },
+    {
+      "@type": "Book",
+      "@id": "https://summaries.muthu.co/posts/productivity_and_habits/the-4-disciplines-of-execution/#book",
+      "name": "The 4 Disciplines of Execution",
+      "author": [
+        {"@type": "Person", "name": "Chris McChesney"},
+        {"@type": "Person", "name": "Sean Covey"},
+        {"@type": "Person", "name": "Jim Huling"}
+      ],
+      "inLanguage": "en"
+    }
+  ]
+}

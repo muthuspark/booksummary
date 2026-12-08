@@ -1,0 +1,13 @@
+{"category":"Performance","data_type":"LAB ONLY (local Lighthouse 13.5.0, single run each; PSI keyless rate-limited; no CrUX/field data available)","score":82,
+"lighthouse_performance":{"home":{"mobile":0.92,"desktop":1.0},"/posts/architecture_and_urban_planning/a-pattern-language/":{"mobile":0.81,"desktop":1.0},"/posts/greatest_novels/1984/":{"mobile":0.96,"desktop":1.0}},
+"note":"Wrapper exposed category scores only; LCP/TBT/CLS values were not extracted and are not reported.",
+"measured":{"ttfb_s_curl":0.047,"home_html_gzip_bytes":8821,"cache_control":"max-age=600 on all assets incl. hashed CSS","logo_png_bytes":167816,"hero_a_pattern_language_bytes":{"480w":104172,"800w":267646,"1254w":596108},"hero_1984_640w_bytes":61562,"search_json_gzip_bytes":111413,"home_img_count":36},
+"findings":[
+{"severity":"medium","id":"P1","title":"Mobile score 0.81 on large-hero article","detail":"a-pattern-language hero ships up to 596 KB webp (1254w); fetchpriority=high already set. Likely LCP/image weight cost (hypothesis, metrics not extracted). Cap hero at 800w, recompress quality ~70 or use AVIF."},
+{"severity":"medium","id":"P2","title":"Render-blocking Google Fonts CSS (Crimson Text, 4 styles)","detail":"Stylesheet on fonts.googleapis.com blocks render, needs 2 extra origins; display=swap present. Self-host woff2 (latin subset, preload regular 400), drop unused italic/700 variants."},
+{"severity":"medium","id":"P3","title":"Short cache TTL (GitHub Pages max-age=600)","detail":"Content-hashed CSS/JS and images get 10-minute cache; cannot be changed on GH Pages. Fronting with Cloudflare/CDN with long immutable edge/browser TTL for hashed assets fixes repeat-visit cost."},
+{"severity":"low","id":"P4","title":"logo.png 168 KB used as favicon","detail":"Resize to 32/180px or SVG/ICO; reduces wasted bytes."},
+{"severity":"low","id":"P5","title":"Third-party GA gtag (async)","detail":"Async, low impact; consider delaying until interaction."},
+{"severity":"low","id":"P6","title":"Home page 36 thumbnails, 80/160w webp, lazy, sized","detail":"Good practice; no CLS risk. search.json 111 KB gzip fetched only on demand (verify)."},
+{"severity":"info","id":"P7","title":"Strengths","detail":"TTFB ~47 ms via Fastly, HTTP/2, gzip, tiny HTML (9-18 KB gz), webp with srcset, width/height set, fetchpriority=high hero, deferred JS. Brotli not used."}
+]}

@@ -1,0 +1,27 @@
+{
+  "url": "https://summaries.muthu.co/",
+  "status_code": 200,
+  "render_error": null,
+  "html_findings": {
+    "real_buttons": 0,
+    "real_anchors": 158,
+    "div_onclick_widgets": 0,
+    "semantic_landmarks": 43,
+    "inputs_without_aria": 0,
+    "inputs_without_label": 0
+  },
+  "a11y_findings": {
+    "tree_present": true,
+    "total_nodes": 1058,
+    "interactive_nodes": 122,
+    "role_button": 0,
+    "role_link": 122,
+    "role_generic": 2,
+    "unnamed_interactive": 0
+  },
+  "score": 100,
+  "score_status": "complete",
+  "partial": false,
+  "partial_reasons": [],
+  "issues": []
+}

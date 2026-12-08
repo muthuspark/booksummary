@@ -1,0 +1,13 @@
+# robots.txt for Book Summaries
+# https://summaries.muthu.co
+#
+# One group for all crawlers. Named groups (Googlebot, Bingbot) were removed:
+# a crawler obeys only its most specific group, so they bypassed these disallows.
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /search.json
+Disallow: /listings.json
+
+Sitemap: https://summaries.muthu.co/sitemap.xml

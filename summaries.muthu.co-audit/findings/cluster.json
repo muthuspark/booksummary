@@ -1,0 +1,754 @@
+{
+ "data_source_notes": "GSC rows from Queries.csv export (period not stated, ~1000 queries, 46,200 impressions, 106 clicks, overall CTR ~0.23%). WebSearch rows have null numeric fields. Autocomplete not used. 10 WebSearch queries used (live PAA boxes not exposed, so PAA is question-mining fallback; labelled by source_type).",
+ "keyword_opportunities": [
+  {
+   "keyword": "leading without authority summary",
+   "cluster": "leadership",
+   "intent": "informational-book-summary",
+   "est_difficulty": "medium (Blinkist, Shortform, publisher pages hold top slots)",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 18.11,
+   "current_ranking": "https://summaries.muthu.co/posts/leadership_and_influence/leading-without-authority",
+   "impressions_90d_or_export_period": 1429,
+   "clicks": 1,
+   "ctr": "0.07%",
+   "serp_features": "organic; summary/PDF-summary results",
+   "recommended_action": "Rewrite title/meta to lead with 'Leading Without Authority summary: Co-Elevation key takeaways'; add TL;DR, 5 key ideas, FAQ; push internal links from leadership hub and Ferrazzi author page",
+   "target_url": "https://summaries.muthu.co/posts/leadership_and_influence/leading-without-authority",
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "pattern language",
+   "cluster": "architecture",
+   "intent": "informational-entity",
+   "est_difficulty": "high (Wikipedia, Harvard GSD, academic)",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 8.58,
+   "current_ranking": "https://summaries.muthu.co/posts/architecture_and_urban_planning/a-pattern-language",
+   "impressions_90d_or_export_period": 1436,
+   "clicks": 0,
+   "ctr": "0%",
+   "serp_features": "organic; Wikipedia dominant",
+   "recommended_action": "Page is on page 1 yet 0 clicks: title/snippet mismatched to a head term. Retitle 'A Pattern Language (Christopher Alexander): Summary of the 253 patterns'; add 'what is a pattern language' definition block and software-design-patterns section",
+   "target_url": "https://summaries.muthu.co/posts/architecture_and_urban_planning/a-pattern-language",
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "andrew norton diana",
+   "cluster": "biographies",
+   "intent": "navigational/informational-book",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 6.86,
+   "current_ranking": "https://summaries.muthu.co/posts/biographies/diana-her-true-story",
+   "impressions_90d_or_export_period": 846,
+   "clicks": 8,
+   "ctr": "0.95%",
+   "serp_features": "organic",
+   "recommended_action": "Improve title/snippet with 'Diana: Her True Story' author and book-edition cues; add 'About the book / author (Andrew Morton)' block, spelling variant handling (Norton vs Morton); link from biographies hub",
+   "target_url": "https://summaries.muthu.co/posts/biographies/diana-her-true-story",
+   "data_source": "gsc",
+   "note": "Query misspells Morton; add alias text naturally"
+  },
+  {
+   "keyword": "andrew norton diana book",
+   "cluster": "biographies",
+   "intent": "informational-book",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 6.67,
+   "current_ranking": "https://summaries.muthu.co/posts/biographies/diana-her-true-story",
+   "impressions_90d_or_export_period": 202,
+   "clicks": 5,
+   "ctr": "2.48%",
+   "serp_features": "organic",
+   "recommended_action": "Same page as above; do not create a second page (cannibalisation risk)",
+   "target_url": "https://summaries.muthu.co/posts/biographies/diana-her-true-story",
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "passionate marriage summary",
+   "cluster": "relationships",
+   "intent": "informational-book-summary",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 9.9,
+   "current_ranking": "https://summaries.muthu.co/posts/marriage_and_relationships/passionate-marriage",
+   "impressions_90d_or_export_period": 319,
+   "clicks": 5,
+   "ctr": "1.57%",
+   "serp_features": "organic; Goodreads, publisher",
+   "recommended_action": "Strengthen title/meta with 'differentiation of self' hook; add key-ideas list and exercises section; FAQ block",
+   "target_url": "https://summaries.muthu.co/posts/marriage_and_relationships/passionate-marriage",
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "love must be tough summary",
+   "cluster": "relationships",
+   "intent": "informational-book-summary",
+   "est_difficulty": "low-medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 9.31,
+   "current_ranking": "https://summaries.muthu.co/posts/marriage_and_relationships/love-must-be-tough",
+   "impressions_90d_or_export_period": 202,
+   "clicks": 3,
+   "ctr": "1.49%",
+   "serp_features": "organic",
+   "recommended_action": "Title/meta refresh; add TL;DR and quotes-free key-lessons list",
+   "target_url": "https://summaries.muthu.co/posts/marriage_and_relationships/love-must-be-tough",
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "the power of logical thinking",
+   "cluster": "decision-making",
+   "intent": "informational-book",
+   "est_difficulty": "low-medium",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 11.47,
+   "current_ranking": "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/the-power-of-logical-thinking",
+   "impressions_90d_or_export_period": 164,
+   "clicks": 3,
+   "ctr": "1.83%",
+   "serp_features": "organic",
+   "recommended_action": "Add 'summary' + author (Marilyn vos Savant) cues in title; add key examples",
+   "target_url": "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/the-power-of-logical-thinking",
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "the decision book summary",
+   "cluster": "decision-making",
+   "intent": "informational-book-summary",
+   "est_difficulty": "medium (Shortform, getAbstract, Actionable Books)",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 12.05,
+   "current_ranking": "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/the-decision-book",
+   "impressions_90d_or_export_period": 111,
+   "clicks": 0,
+   "ctr": "0%",
+   "serp_features": "organic; summary sites",
+   "recommended_action": "Add a model-by-model table (50 models; highlight Eisenhower, Swiss Cheese, Personal Performance); unique angle vs paywalled summaries",
+   "target_url": "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/the-decision-book",
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "the salt fix summary",
+   "cluster": "health",
+   "intent": "informational-book-summary",
+   "est_difficulty": "low-medium",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 10.55,
+   "current_ranking": "https://summaries.muthu.co/posts/health_and_wellness/the-salt-fix",
+   "impressions_90d_or_export_period": 125,
+   "clicks": 1,
+   "ctr": "0.8%",
+   "serp_features": "organic",
+   "recommended_action": "Title/meta refresh; add key claims vs evidence caveat (YMYL: add medical disclaimer and reviewer note)",
+   "target_url": "https://summaries.muthu.co/posts/health_and_wellness/the-salt-fix",
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "the recognitions summary",
+   "cluster": "greatest-novels",
+   "intent": "informational-literary",
+   "est_difficulty": "medium (SparkNotes-style, Wikipedia)",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 9.49,
+   "current_ranking": "https://summaries.muthu.co/posts/greatest_novels/the-recognitions",
+   "impressions_90d_or_export_period": 85,
+   "clicks": 0,
+   "ctr": "0%",
+   "serp_features": "organic",
+   "recommended_action": "Add plot overview, themes, characters, ending-explained sections; consolidate with bare 'the recognitions' query (87 imp, pos 13.36) on the same URL",
+   "target_url": "https://summaries.muthu.co/posts/greatest_novels/the-recognitions",
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "the obscene bird of night summary",
+   "cluster": "greatest-novels",
+   "intent": "informational-literary",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 14.19,
+   "current_ranking": "https://summaries.muthu.co/posts/greatest_novels/the-obscene-bird-of-night",
+   "impressions_90d_or_export_period": 80,
+   "clicks": 6,
+   "ctr": "7.5%",
+   "serp_features": "organic",
+   "recommended_action": "Already converting; add themes/characters sections and move up to top 10; template to other Latin American novels",
+   "target_url": "https://summaries.muthu.co/posts/greatest_novels/the-obscene-bird-of-night",
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "three pillars of zen summary",
+   "cluster": "spirituality",
+   "intent": "informational-book-summary",
+   "est_difficulty": "low-medium",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 10.54,
+   "current_ranking": "https://summaries.muthu.co/posts/spirituality_and_meaning/the-three-pillars-of-zen",
+   "impressions_90d_or_export_period": 78,
+   "clicks": 0,
+   "ctr": "0%",
+   "serp_features": "organic",
+   "recommended_action": "Add chapter-level takeaways + glossary (zazen, koan, satori); retitle",
+   "target_url": "https://summaries.muthu.co/posts/spirituality_and_meaning/the-three-pillars-of-zen",
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "the mind of the strategist summary",
+   "cluster": "decision-making",
+   "intent": "informational-book-summary",
+   "est_difficulty": "low-medium",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 9,
+   "current_ranking": "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/the-mind-of-the-strategist",
+   "impressions_90d_or_export_period": 70,
+   "clicks": 2,
+   "ctr": "2.86%",
+   "serp_features": "organic",
+   "recommended_action": "Title refresh; add 'Kenichi Ohmae 3Cs' framework block",
+   "target_url": "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/the-mind-of-the-strategist",
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "the new rules of marriage summary",
+   "cluster": "relationships",
+   "intent": "informational-book-summary",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 8.69,
+   "current_ranking": "https://summaries.muthu.co/posts/marriage_and_relationships/the-new-rules-of-marriage",
+   "impressions_90d_or_export_period": 65,
+   "clicks": 0,
+   "ctr": "0%",
+   "serp_features": "organic",
+   "recommended_action": "Title/meta refresh with Terrence Real; page-1 but zero clicks",
+   "target_url": "https://summaries.muthu.co/posts/marriage_and_relationships/the-new-rules-of-marriage",
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "quit like a millionaire summary",
+   "cluster": "finance",
+   "intent": "informational-book-summary",
+   "est_difficulty": "medium",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 14.59,
+   "current_ranking": "https://summaries.muthu.co/posts/wealth_and_finance/quit-like-a-millionaire",
+   "impressions_90d_or_export_period": 58,
+   "clicks": 2,
+   "ctr": "3.45%",
+   "serp_features": "organic",
+   "recommended_action": "Add FIRE-related FAQ (what is FIRE, how much to retire early); internal link from wealth hub",
+   "target_url": "https://summaries.muthu.co/posts/wealth_and_finance/quit-like-a-millionaire",
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "patrick lencioni",
+   "cluster": "leadership",
+   "intent": "navigational/author",
+   "est_difficulty": "high (author site, Wikipedia)",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 9.49,
+   "current_ranking": "https://summaries.muthu.co/posts/leadership_and_influence/the-five-dysfunctions-of-a-team",
+   "impressions_90d_or_export_period": 99,
+   "clicks": 0,
+   "ctr": "0%",
+   "serp_features": "organic",
+   "recommended_action": "Strengthen author page /authors/patrick-lencioni: add bio, list of all Lencioni summaries, link to Five Dysfunctions of a Team",
+   "target_url": "https://summaries.muthu.co/posts/leadership_and_influence/the-five-dysfunctions-of-a-team",
+   "data_source": "gsc",
+   "note": "Author page is the better landing target; verify it exists"
+  },
+  {
+   "keyword": "rohinton mistry",
+   "cluster": "greatest-novels",
+   "intent": "navigational/author",
+   "est_difficulty": "high",
+   "opportunity": "low-medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": 9.25,
+   "current_ranking": null,
+   "impressions_90d_or_export_period": 89,
+   "clicks": 0,
+   "ctr": "0%",
+   "serp_features": "organic",
+   "recommended_action": "Create/expand author page with all Mistry titles reviewed; thin author pages (<300 words) flagged in crawl",
+   "target_url": null,
+   "data_source": "gsc",
+   "note": ""
+  },
+  {
+   "keyword": "joel greenblatt and [name] (62 query variants, 3,787 impressions combined)",
+   "cluster": "finance",
+   "intent": "name-pair/entity (likely scraped co-mention)",
+   "est_difficulty": "n/a",
+   "opportunity": "low",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": "~6.9-10.6 (varied)",
+   "current_ranking": "https://summaries.muthu.co/posts/wealth_and_finance/the-little-book-that-still-beats-the-market",
+   "impressions_90d_or_export_period": 3787,
+   "clicks": 0,
+   "ctr": "0%",
+   "serp_features": "none",
+   "recommended_action": "Low-value, zero-click long tail that suggests a page lists many names beside Greenblatt. Do not chase. Check which page matches; if boilerplate, reduce name lists, and keep Greenblatt content on The Little Book That Still Beats the Market page",
+   "target_url": "https://summaries.muthu.co/posts/wealth_and_finance/the-little-book-that-still-beats-the-market",
+   "data_source": "gsc",
+   "note": "Aggregated, position range from export; noise-prone"
+  },
+  {
+   "keyword": "free book summaries",
+   "cluster": "hub",
+   "intent": "commercial-investigation",
+   "est_difficulty": "high (listicles, Four Minute Books, SoBrief, QuickRead)",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": "listicles; brand sites",
+   "recommended_action": "Homepage/about: add positioning copy (free, no signup, 900+ titles, ASD-STE100 plain English) and a /how-we-write page",
+   "target_url": "https://summaries.muthu.co/",
+   "data_source": "websearch_serp_inference"
+  },
+  {
+   "keyword": "book summaries by category / nonfiction book summaries list",
+   "cluster": "hub",
+   "intent": "navigational-commercial",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": "brand sites",
+   "recommended_action": "Build 5-8 priority category hubs with intro copy, top picks, and reading-order",
+   "target_url": "https://summaries.muthu.co/categories",
+   "data_source": "websearch_serp_inference"
+  },
+  {
+   "keyword": "blinkist alternatives free",
+   "cluster": "hub",
+   "intent": "commercial",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": "listicles (MakeUseOf etc.)",
+   "recommended_action": "Write 'Free Blinkist alternative' comparison page (honest scope: full-length plain-English text, no app/audio)",
+   "target_url": "new page",
+   "data_source": "websearch_serp_inference"
+  },
+  {
+   "keyword": "shortform vs blinkist (and free alternative)",
+   "cluster": "hub",
+   "intent": "commercial-comparison",
+   "est_difficulty": "very high (brand-owned content)",
+   "opportunity": "low",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": "brand blog posts",
+   "recommended_action": "Low priority; capture via alternatives page instead",
+   "target_url": "new page",
+   "data_source": "websearch_serp_inference"
+  },
+  {
+   "keyword": "best books on leadership summaries",
+   "cluster": "leadership",
+   "intent": "commercial-investigation",
+   "est_difficulty": "medium-high",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": "listicles",
+   "recommended_action": "Leadership hub page ranking top 15 books with one-line takeaways",
+   "target_url": "https://summaries.muthu.co/categories/leadership-and-influence",
+   "data_source": "websearch_serp_inference"
+  },
+  {
+   "keyword": "best value investing books summary",
+   "cluster": "finance",
+   "intent": "commercial-investigation",
+   "est_difficulty": "medium-high",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": null,
+   "serp_features": "listicles; Blinkist/Shortform pages for Greenblatt",
+   "recommended_action": "Wealth hub plus 'value investing reading path' linking Little Book trio (Greenblatt, Common Sense Investing, Value Investing)",
+   "target_url": "https://summaries.muthu.co/categories/wealth-and-finance",
+   "data_source": "websearch_serp_inference"
+  }
+ ],
+ "paa_and_questions": [
+  {
+   "question": "What is the central idea of Leading Without Authority (co-elevation)?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "partial",
+   "target_url": "https://summaries.muthu.co/posts/leadership_and_influence/leading-without-authority",
+   "serp_format": "paragraph + list"
+  },
+  {
+   "question": "What is a pattern language and how is it used in software design?",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "partial",
+   "target_url": "https://summaries.muthu.co/posts/architecture_and_urban_planning/a-pattern-language",
+   "serp_format": "definition paragraph"
+  },
+  {
+   "question": "How many patterns are in A Pattern Language?",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "verify",
+   "target_url": "a-pattern-language (answer: 253)",
+   "serp_format": "featured snippet/short answer"
+  },
+  {
+   "question": "What is differentiation of self in Passionate Marriage?",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "partial",
+   "target_url": "https://summaries.muthu.co/posts/marriage_and_relationships/passionate-marriage",
+   "serp_format": "paragraph"
+  },
+  {
+   "question": "What are the 50 models in The Decision Book?",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "unknown",
+   "target_url": "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/the-decision-book",
+   "serp_format": "list/table"
+  },
+  {
+   "question": "Is the Magic Formula in The Little Book That Beats the Market still worth using?",
+   "source_type": "inferred_question",
+   "intent": "informational/commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "unknown",
+   "target_url": "https://summaries.muthu.co/posts/wealth_and_finance/the-little-book-that-still-beats-the-market",
+   "serp_format": "paragraph"
+  },
+  {
+   "question": "Are there free alternatives to Blinkist?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no",
+   "target_url": "new page",
+   "serp_format": "listicle"
+  },
+  {
+   "question": "How are the summaries on this site written (human or AI)?",
+   "source_type": "inferred_question",
+   "intent": "navigational/trust",
+   "funnel_stage": "consideration",
+   "answered_on_site": "partial (about page thin)",
+   "target_url": "https://summaries.muthu.co/about",
+   "serp_format": "paragraph"
+  },
+  {
+   "question": "Is Shortform worth it compared to free summaries?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "commercial",
+   "funnel_stage": "decision",
+   "answered_on_site": "no",
+   "target_url": "new page",
+   "serp_format": "comparison table"
+  },
+  {
+   "question": "Are the Salt Fix claims backed by evidence?",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "unknown",
+   "target_url": "https://summaries.muthu.co/posts/health_and_wellness/the-salt-fix",
+   "serp_format": "paragraph"
+  },
+  {
+   "question": "What is the ending of The Obscene Bird of Night explained?",
+   "source_type": "inferred_question",
+   "intent": "informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "unknown",
+   "target_url": "https://summaries.muthu.co/posts/greatest_novels/the-obscene-bird-of-night",
+   "serp_format": "paragraph"
+  },
+  {
+   "question": "Which Patrick Lencioni book should I read first?",
+   "source_type": "inferred_question",
+   "intent": "commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no",
+   "target_url": "author page",
+   "serp_format": "list"
+  }
+ ],
+ "paa_data_source": "question-mining fallback (no live PAA)",
+ "competitor_comparison": {
+  "selection_method": "Competitors named in WebSearch SERPs; not fetched",
+  "competitors": [
+   {
+    "name": "Four Minute Books (fourminutebooks.com)",
+    "selection_method": "Named repeatedly in free-summary listicles in the 'free book summaries website' SERP; not directly fetched",
+    "notes": {
+     "landing_pages": "1,200+ summaries (per listicle)",
+     "depth": "Short, ~4 min, one-page per book",
+     "proof": "Established brand, mentioned by multiple roundups",
+     "schema": "not checked",
+     "tools_assets": "free PDFs/ newsletter (per listicles; unverified)",
+     "pricing_clarity": "Free"
+    }
+   },
+   {
+    "name": "SoBrief (sobrief.com)",
+    "selection_method": "Listed as a large free text/audio directory in the same SERP; not fetched",
+    "notes": {
+     "landing_pages": "very large directory",
+     "depth": "Text + audio, chapter-style",
+     "proof": "Frequently cited as one of the largest free sites",
+     "schema": "not checked",
+     "tools_assets": "audio",
+     "pricing_clarity": "Free"
+    }
+   },
+   {
+    "name": "Shortform / Blinkist (paid)",
+    "selection_method": "Top organic domains for 'leading without authority summary' and 'the decision book summary' and 'little book that beats the market summary'",
+    "notes": {
+     "landing_pages": "1,000-1,500 (Shortform) / ~6,500 (Blinkist) titles per vendor claims",
+     "depth": "Shortform deepest, with commentary/exercises; Blinkist short",
+     "proof": "App store reviews, brand",
+     "schema": "not checked",
+     "tools_assets": "apps, audio, PDF",
+     "pricing_clarity": "Paywalled (~$24/mo Shortform per a review)"
+    }
+   },
+   {
+    "name": "This site",
+    "selection_method": "Target",
+    "notes": {
+     "landing_pages": "~916 summaries across 39 categories",
+     "depth": "Full text, plain English",
+     "proof": "Author pages are thin (<300 words), about page is thin",
+     "schema": "not assessed here",
+     "tools_assets": "none (no audio/PDF/quiz)",
+     "pricing_clarity": "Free, not stated prominently"
+    }
+   }
+  ]
+ },
+ "content_gaps": [
+  {
+   "topic": "Title/snippet optimisation for page-1 zero-click pages (pattern language, leading without authority, passionate marriage etc.)",
+   "gap_type": "on-page/CTR",
+   "funnel_stage": "consideration",
+   "why_it_matters": "1,400+ impressions at pos 8.6 and 0 clicks; fastest traffic win",
+   "recommended_format": "Rewrite title and meta; add TL;DR block",
+   "priority": "P1",
+   "effort": "S"
+  },
+  {
+   "topic": "Category hubs for top 6-8 categories",
+   "gap_type": "architecture/hub",
+   "funnel_stage": "awareness-consideration",
+   "why_it_matters": "Category pages are unlikely to carry intro/curation; hubs capture 'best X books' queries",
+   "recommended_format": "Hub page with intro, ranked picks, reading path",
+   "priority": "P1",
+   "effort": "M"
+  },
+  {
+   "topic": "Author hub pages are thin (<300 words)",
+   "gap_type": "entity/content",
+   "funnel_stage": "awareness",
+   "why_it_matters": "Author queries (Lencioni, Mistry, Shane Parrish) rank pos 7-9 yet 0 clicks",
+   "recommended_format": "Expand to bio + all summaries + links",
+   "priority": "P1",
+   "effort": "M"
+  },
+  {
+   "topic": "Free-alternative/comparison page",
+   "gap_type": "commercial",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Capture 'free Blinkist alternative' intent; pitch plain-English full text",
+   "recommended_format": "Comparison page, honest limits",
+   "priority": "P2",
+   "effort": "S"
+  },
+  {
+   "topic": "Site trust: about/how-we-write page (E-E-A-T)",
+   "gap_type": "trust",
+   "funnel_stage": "decision",
+   "why_it_matters": "Summaries of summaries criticism in SERPs; show method and sources",
+   "recommended_format": "About page with method, sourcing, update policy",
+   "priority": "P2",
+   "effort": "S"
+  },
+  {
+   "topic": "Model/framework tables for framework books (Decision Book, Mind of the Strategist)",
+   "gap_type": "depth",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Differentiates from paywalled competitors",
+   "recommended_format": "Table/list inside post",
+   "priority": "P2",
+   "effort": "M"
+  },
+  {
+   "topic": "Name-pair noise (Greenblatt + executives)",
+   "gap_type": "cleanup/cannibalisation",
+   "funnel_stage": "n/a",
+   "why_it_matters": "62 queries with zero clicks suggest boilerplate name lists; dilutes relevance",
+   "recommended_format": "Audit source page; trim",
+   "priority": "P3",
+   "effort": "S"
+  },
+  {
+   "topic": "Reading-path/topic bundles (value investing trio, relationships)",
+   "gap_type": "internal linking",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Raises pages per session and spreads authority",
+   "recommended_format": "Curated path posts",
+   "priority": "P2",
+   "effort": "M"
+  }
+ ],
+ "hub_spoke_recommendations": [
+  {
+   "hub": "/categories/leadership-and-influence",
+   "pillar_title": "Best Leadership Books: Summaries and Reading Order",
+   "spokes": [
+    "leading-without-authority",
+    "the-five-dysfunctions-of-a-team",
+    "the-heart-of-business",
+    "the-4-disciplines-of-execution"
+   ],
+   "note": "Hub links to all, each spoke links back and to 2 peers"
+  },
+  {
+   "hub": "/categories/wealth-and-finance",
+   "pillar_title": "Best Money and Investing Books: Summaries",
+   "spokes": [
+    "the-little-book-that-still-beats-the-market",
+    "the-little-book-of-value-investing",
+    "the-little-book-of-common-sense-investing",
+    "quit-like-a-millionaire",
+    "smart-women-finish-rich"
+   ],
+   "note": "Value-investing sub-cluster (first three) and FIRE sub-cluster"
+  },
+  {
+   "hub": "/categories/decision-making-and-critical-thinking",
+   "pillar_title": "Decision-Making Books: Frameworks Compared",
+   "spokes": [
+    "the-decision-book",
+    "the-mind-of-the-strategist",
+    "the-power-of-logical-thinking"
+   ],
+   "note": "Pair with framework tables"
+  },
+  {
+   "hub": "/categories/marriage-and-relationships",
+   "pillar_title": "Best Relationship Books: Summaries",
+   "spokes": [
+    "passionate-marriage",
+    "love-must-be-tough",
+    "the-new-rules-of-marriage"
+   ],
+   "note": "Three spokes already show page-1 impressions"
+  },
+  {
+   "hub": "/categories/biographies",
+   "pillar_title": "Best Biographies Summarised",
+   "spokes": [
+    "diana-her-true-story"
+   ],
+   "note": "Needs more spokes; author alias handling"
+  },
+  {
+   "hub": "/categories/spirituality-and-meaning",
+   "pillar_title": "Spiritual Classics: Summaries",
+   "spokes": [
+    "autobiography-of-a-yogi",
+    "the-three-pillars-of-zen"
+   ],
+   "note": "Add glossary"
+  },
+  {
+   "hub": "/categories/greatest-novels",
+   "pillar_title": "Greatest Novels: Plot, Themes and Endings Explained",
+   "spokes": [
+    "the-recognitions",
+    "the-obscene-bird-of-night"
+   ],
+   "note": "Literary summary template with themes/characters"
+  }
+ ],
+ "cannibalization": {
+  "checks": "No two target rows share a URL unless variants of same query (andrew norton diana x2; the recognitions x2); keyword-discovery cannibalization_candidates not re-reviewed here",
+  "warning": "Do not create separate pages for query variants."
+ },
+ "category_findings": {
+  "headline": "Site is visible (many page-1 positions) but CTR is ~0.23%: titles/snippets and brand-intent mismatch are the main issue, not indexation.",
+  "striking_distance_count": 18
+ }
+}

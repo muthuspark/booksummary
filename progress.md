@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **915**.
+Total books summarized: **916**.
 
-Books planned: **31**. Total tracked: **946**.
+Books planned: **30**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (31)
+## Books to Summarize (30)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -1010,7 +1010,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 - [x] [Art and Illusion by E. H. Gombrich](content/posts/art_and_visual_culture/art-and-illusion/index.md)
 - [x] [On Photography by Susan Sontag](content/posts/art_and_visual_culture/on-photography/index.md)
 - [x] [The Lives of the Artists by Giorgio Vasari](content/posts/art_and_visual_culture/the-lives-of-the-artists/index.md)
-- [ ] The Story of Art by E. H. Gombrich
+- [x] [The Story of Art by E. H. Gombrich](content/posts/art_and_visual_culture/the-story-of-art/index.md)
 - [x] [Ways of Seeing by John Berger](content/posts/art_and_visual_culture/ways-of-seeing/index.md)
 
 ### Music and Sound (5)

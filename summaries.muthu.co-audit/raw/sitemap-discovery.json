@@ -1,0 +1,130 @@
+{
+  "target": "https://summaries.muthu.co",
+  "robots_url": "https://summaries.muthu.co/robots.txt",
+  "declared": [
+    {
+      "url": "https://summaries.muthu.co/sitemap.xml",
+      "query_redacted": false
+    }
+  ],
+  "found": [
+    {
+      "url": "https://summaries.muthu.co/sitemap.xml",
+      "query_redacted": false,
+      "source": "robots.txt",
+      "status_code": 200,
+      "kind": "urlset",
+      "valid": true,
+      "error": null
+    }
+  ],
+  "checked": [
+    {
+      "url": "https://summaries.muthu.co/sitemap.xml",
+      "query_redacted": false,
+      "source": "robots.txt",
+      "status_code": 200,
+      "kind": "urlset",
+      "valid": true,
+      "error": null
+    },
+    {
+      "url": "https://summaries.muthu.co/sitemap_index.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://summaries.muthu.co/sitemap-index.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://summaries.muthu.co/wp-sitemap.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    }
+  ],
+  "warnings": [],
+  "error": null,
+  "expanded": {
+    "files": [
+      {
+        "url": "https://summaries.muthu.co/sitemap.xml",
+        "query_redacted": false,
+        "source": "robots.txt",
+        "status_code": 200,
+        "kind": "urlset",
+        "valid": true,
+        "error": null,
+        "gzip": false,
+        "bytes": 150032,
+        "decompressed_bytes": null,
+        "url_count": 1074,
+        "child_count": 0,
+        "invalid_loc_count": 0,
+        "duplicate_count": 0,
+        "lastmod_count": 1073,
+        "lastmod_invalid_count": 0,
+        "lastmod_oldest": "2026-10-25T12:21:04+05:30",
+        "lastmod_newest": "2026-12-07T17:04:25+05:30",
+        "lastmod_most_common": "2026-10-31T12:27:02+05:30",
+        "lastmod_identical_share": 0.781,
+        "cross_host_url_count": 0,
+        "cross_host_url_examples": [],
+        "redacted_url_count": 0,
+        "redacted_url_examples": [],
+        "findings": [],
+        "sample_urls": [
+          "https://summaries.muthu.co/posts/marriage_and_relationships/101-questions-to-ask-before-you-get-married/",
+          "https://summaries.muthu.co/posts/history_and_archaeology/1491/",
+          "https://summaries.muthu.co/posts/productivity_and_habits/168-hours/",
+          "https://summaries.muthu.co/posts/greatest_novels/1984/",
+          "https://summaries.muthu.co/posts/greatest_novels/2666/",
+          "https://summaries.muthu.co/posts/astronomy_and_space/a-brief-history-of-time/",
+          "https://summaries.muthu.co/posts/greatest_novels/a-fine-balance/",
+          "https://summaries.muthu.co/posts/greatest_novels/a-house-for-mr-biswas/",
+          "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/a-mind-for-numbers/",
+          "https://summaries.muthu.co/posts/spirituality_and_meaning/a-new-earth/",
+          "https://summaries.muthu.co/posts/greatest_novels/a-passage-to-india/",
+          "https://summaries.muthu.co/posts/architecture_and_urban_planning/a-pattern-language/",
+          "https://summaries.muthu.co/posts/wealth_and_finance/a-random-walk-down-wall-street/",
+          "https://summaries.muthu.co/posts/greatest_novels/a-tale-of-two-cities/",
+          "https://summaries.muthu.co/posts/creativity_and_innovation/a-whack-on-the-side-of-the-head/",
+          "https://summaries.muthu.co/about/",
+          "https://summaries.muthu.co/posts/greatest_novels/absalom-absalom/",
+          "https://summaries.muthu.co/posts/relationships_and_communication/act-with-love/",
+          "https://summaries.muthu.co/authors/adam-grant/",
+          "https://summaries.muthu.co/categories/additional-requested-books/"
+        ]
+      }
+    ],
+    "totals": {
+      "sitemap_files": 1,
+      "total_urls": 1074,
+      "unique_urls": 1074,
+      "duplicates_within_files": 0,
+      "duplicates_across_files": 0,
+      "invalid_locs": 0
+    },
+    "children": {
+      "limit": 50,
+      "listed": 0,
+      "fetched": 0,
+      "skipped": 0
+    },
+    "truncated": false,
+    "sample_size": 20
+  }
+}

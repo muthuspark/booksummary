@@ -1,0 +1,1423 @@
+{
+ "meta": {
+  "domain": "summaries.muthu.co",
+  "url": "https://summaries.muthu.co/",
+  "audit_date": "2026-12-08",
+  "pages_crawled": 100,
+  "html_pages": 100,
+  "sitemap_urls": 1074,
+  "data_sources": [
+   "render_page",
+   "crawl_site",
+   "transport_check",
+   "page_checks",
+   "content_quality",
+   "metadata_template",
+   "local Lighthouse 13.5.0",
+   "Common Crawl web graph",
+   "GSC export (Queries.csv)",
+   "WebSearch",
+   "local Hugo source"
+  ],
+  "unavailable": [
+   "Live Google API access (URL Inspection, Search Analytics by page)",
+   "GA4",
+   "CrUX field data",
+   "PageSpeed Insights (HTTP 429)",
+   "Moz",
+   "Bing Webmaster",
+   "DataForSEO"
+  ]
+ },
+ "summary": {
+  "health_score": 76,
+  "business_type": "Publisher (book-summary library)",
+  "top_findings": [
+   "Page-1 rankings with 0.23% CTR (46.2k impressions, 106 clicks)",
+   "/about claims sources on every summary; 820/916 have none",
+   "No publish dates in front matter: no datePublished, bulk lastmod",
+   "Older high-impression posts are generic AI-style prose"
+  ],
+  "quick_wins": [
+   "Apply 13 title/description rewrites",
+   "Shorten post <title> template",
+   "Reword /about sources claim",
+   "Backfill date: from git history",
+   "Eager-load first card image"
+  ]
+ },
+ "categories": [
+  {
+   "name": "Technical SEO",
+   "score": 88,
+   "weight": 22,
+   "what_works": [
+    "HTTP->HTTPS single 301 hop; TLS 1.3",
+    "Self-referencing canonicals incl. pagination",
+    "100/100 crawled pages HTTP 200; no duplicate titles/descriptions",
+    "Static SSR HTML; real 404s",
+    "748 single-book author pages correctly noindexed and kept out of sitemap"
+   ],
+   "findings": [
+    {
+     "title": "No security headers (HSTS, CSP, X-Content-Type-Options, etc.)",
+     "severity": "Medium",
+     "description": "transport_check.py: none present. GitHub Pages cannot set custom headers.",
+     "recommendation": "Front the site with a CDN (e.g. Cloudflare) and set HSTS + nosniff + Referrer-Policy.",
+     "effort": "Medium",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sI https://summaries.muthu.co/ shows strict-transport-security"
+    },
+    {
+     "title": "Duplicate H1 on older posts",
+     "severity": "Medium",
+     "description": "Template emits an H1 (layouts/_default/single.html) and older posts open with their own \"# ...\" heading in index.md.",
+     "recommendation": "Demote in-body \"# \" headings to \"##\" (script over content/posts/*/index.md) or strip first H1 in render hook.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "page_checks.py on 3 old posts reports exactly one H1"
+    },
+    {
+     "title": "Links without accessible text",
+     "severity": "Medium",
+     "description": "page_checks links-without-text on homepage, article and listings; likely icon links in header/footer partials.",
+     "recommendation": "Add aria-label to icon-only anchors.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "axe/page_checks: 0 links-without-text"
+    },
+    {
+     "title": "og:url on paginated pages points to homepage",
+     "severity": "Low",
+     "description": "/page/2/ canonical is self but og:url = homepage (layouts/_partials/head.html:47 uses .Permalink).",
+     "recommendation": "Use the paginator URL for og:url on paginated pages.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep og:url docs/page/2/index.html"
+    },
+    {
+     "title": "Homepage H1 repeated across paginated pages",
+     "severity": "Low",
+     "description": "\"Book Summaries\" H1 on /, /page/2/ ... /page/26/ (layouts/index.html:2).",
+     "recommendation": "Append \"\u2013 Page N\" to the H1 on paginated pages.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "H1 differs on /page/2/"
+    },
+    {
+     "title": "IndexNow not implemented",
+     "severity": "Low",
+     "description": "No key file or ping step in render_publish.sh.",
+     "recommendation": "Add IndexNow key file and ping changed URLs after release (helps Bing/Copilot).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Bing Webmaster IndexNow report shows submissions"
+    }
+   ]
+  },
+  {
+   "name": "Content Quality",
+   "score": 68,
+   "weight": 23,
+   "what_works": [
+    "Median post length 1,016 words; only 14 of 916 posts under 500 words",
+    "No templated titles/descriptions (metadata_template templated_ratio 0.0)",
+    "Newer posts are specific and dense"
+   ],
+   "findings": [
+    {
+     "title": "/about claims every summary lists sources; 820 of 916 do not",
+     "severity": "High",
+     "description": "content/about: \"Each summary lists its sources at the end of the page.\" Only 96/916 content/posts/*/index.md contain a Sources/References heading.",
+     "recommendation": "Either add Sources sections (start with top-impression pages) or reword /about to match reality today.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep -li \"^#* *sources\" content/posts/*/*/index.md | wc -l equals post count, or /about wording changed"
+    },
+    {
+     "title": "Two quality tiers: older posts are generic AI-style prose",
+     "severity": "High",
+     "description": "content_quality.py AI-pattern score 24-30 on older pages (Leading Without Authority, Autobiography of a Yogi, Diana) vs 0 on newer pages.",
+     "recommendation": "Rewrite the high-impression older posts first (see keyword table) in the newer style with specifics, examples and sources.",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "content_quality.py AI-pattern score < 10 on rewritten pages; GSC CTR/position on those URLs"
+    },
+    {
+     "title": "Thin author identity (first name only, no byline/credentials)",
+     "severity": "Medium",
+     "description": "Person = \"Muthu\" with no bio, sameAs or jobTitle; /about and author pages < 300 words.",
+     "recommendation": "Expand /about with a real bio, method and editorial policy; add sameAs profiles.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "/about > 400 words; Person schema has sameAs"
+    },
+    {
+     "title": "Inconsistent site counts",
+     "severity": "Medium",
+     "description": "Homepage: 916 summaries / 36 categories; sitemap lists 37 category URLs.",
+     "recommendation": "Find the extra category (likely a casing/slug duplicate) and merge or redirect it.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "sitemap category count equals homepage claim"
+    }
+   ]
+  },
+  {
+   "name": "On-Page SEO",
+   "score": 74,
+   "weight": 20,
+   "what_works": [
+    "Unique titles and descriptions sitewide",
+    "Clean category taxonomy and breadcrumbs"
+   ],
+   "findings": [
+    {
+     "title": "Page-1 rankings with near-zero CTR",
+     "severity": "High",
+     "description": "GSC export: 46.2k impressions, 106 clicks (0.23%). a-pattern-language 1,436 impr/0 clicks (pos 8.6); leading-without-authority 1,429/1; security-analysis 1,304/0; 4 disciplines 985/0.",
+     "recommendation": "Apply rewritten titles/descriptions from fixes/04-titles-and-descriptions.csv via front-matter pagetitle/description.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "GSC CTR on the 13 URLs after 28 days vs. baseline 0.23%"
+    },
+    {
+     "title": "Post titles are long and truncate",
+     "severity": "Medium",
+     "description": "Template builds \"<Title by Authors> \u2013 Summary\" (layouts/_partials/head.html:2); many titles 80-93 chars.",
+     "recommendation": "Change template to \"<Book Title> Summary\" or \"<Book Title> by <Lead Author>: Summary\", capped near 60 chars; keep authors in H1.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Max post <title> length <= 65 chars in docs/"
+    },
+    {
+     "title": "Query/page mismatch for \"andrew norton diana\" (misspelling of Morton)",
+     "severity": "Medium",
+     "description": "1,048 impressions, pos ~6.9, CTR < 1%. SERP is entity/news-led.",
+     "recommendation": "Add an \"About Andrew Morton and the Colthurst tapes\" section and a clearer title; do not repeat the misspelling.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "GSC CTR for the query cluster"
+    }
+   ]
+  },
+  {
+   "name": "Schema / Structured Data",
+   "score": 72,
+   "weight": 10,
+   "what_works": [
+    "Valid JSON-LD on all checked pages",
+    "Article linked to Book via about; BreadcrumbList; CollectionPage; AboutPage"
+   ],
+   "findings": [
+    {
+     "title": "Article missing datePublished; dates come from bulk release commits",
+     "severity": "High",
+     "description": "No post has date: in front matter (0/916). dateModified derives from Hugo lastmod, which bulk \"Release\" commits rewrite.",
+     "recommendation": "Backfill date: from first git commit of each index.md; emit datePublished; set lastmod from git per file.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rich Results Test shows datePublished on articles"
+    },
+    {
+     "title": "Person/Organization lack sameAs, description",
+     "severity": "Medium",
+     "description": "Entity nodes have name and url only.",
+     "recommendation": "Add verified sameAs (TO CONFIRM) and short description; merge blocks into one @graph (fixes/01).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Schema validator: Person has sameAs"
+    },
+    {
+     "title": "Article headline is full \"Title by Authors\" string",
+     "severity": "Low",
+     "description": "Multi-author titles approach 110 chars.",
+     "recommendation": "Use book title only as headline; authors live in Book.author.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "headline <= 110 chars on all posts"
+    }
+   ]
+  },
+  {
+   "name": "Performance (CWV)",
+   "score": 82,
+   "weight": 10,
+   "what_works": [
+    "TTFB ~47 ms via Fastly, HTTP/2, gzip",
+    "WebP + srcset + width/height + fetchpriority=high on article hero",
+    "Lighthouse lab: home 92/100, a-pattern-language 81/100, 1984 96/100 (mobile/desktop 100)"
+   ],
+   "findings": [
+    {
+     "title": "First card image lazy-loaded on homepage/listings",
+     "severity": "Medium",
+     "description": "layouts/_partials/book-card.html:5 sets loading=lazy on every card.",
+     "recommendation": "Eager-load first 1-2 cards with fetchpriority=high.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse LCP element not lazy"
+    },
+    {
+     "title": "Render-blocking Google Fonts stylesheet",
+     "severity": "Medium",
+     "description": "Crimson Text loaded from fonts.googleapis.com.",
+     "recommendation": "Self-host latin woff2, preload, font-display: swap.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "No third-party render-blocking request in Lighthouse"
+    },
+    {
+     "title": "Large hero images on some articles",
+     "severity": "Medium",
+     "description": "a-pattern-language hero up to 596 KB (1254w); mobile score 81. Hypothesis: LCP image weight (LCP value not extracted).",
+     "recommendation": "Cap hero at 800w and recompress (~q70).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Mobile Lighthouse >= 90 on that page"
+    },
+    {
+     "title": "10-minute cache TTL on hashed assets",
+     "severity": "Low",
+     "description": "cache-control: max-age=600 on everything (GitHub Pages limit).",
+     "recommendation": "Fix together with the CDN for security headers: long TTL for fingerprinted assets.",
+     "effort": "Medium",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sI asset shows max-age >= 31536000"
+    }
+   ]
+  },
+  {
+   "name": "AI Search Readiness",
+   "score": 66,
+   "weight": 10,
+   "what_works": [
+    "All AI search and training crawlers allowed",
+    "SSR HTML, 100/100 agent-UX heuristic",
+    "Site cited for 3/5 grounding queries"
+   ],
+   "findings": [
+    {
+     "title": "Weak entity signals; generic brand name",
+     "severity": "Medium",
+     "description": "\"Book Summaries\" collides with many sites; brand query not cited; no sameAs.",
+     "recommendation": "Add bio, sameAs and a distinctive brand line (e.g. \"Muthu's Book Summaries\" - owner decision).",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Brand query returns the site in WebSearch recheck"
+    },
+    {
+     "title": "Few H2s and no question-style headings in older posts",
+     "severity": "Medium",
+     "description": "e.g. passionate-marriage has 1-2 H2s.",
+     "recommendation": "Add 3-5 descriptive/question H2s with 40-60 word direct answers.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Recheck citations 2027-01-07"
+    },
+    {
+     "title": "llms.txt missing",
+     "severity": "Low",
+     "description": "404. Optional; ignored by Google Search.",
+     "recommendation": "Deploy fixes/03-llms.txt after extending category list.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl /llms.txt returns 200"
+    }
+   ]
+  },
+  {
+   "name": "Images",
+   "score": 78,
+   "weight": 5,
+   "what_works": [
+    "WebP with srcset and explicit dimensions",
+    "Unique hero per post"
+   ],
+   "findings": [
+    {
+     "title": "Favicon is a 168 KB PNG",
+     "severity": "Low",
+     "description": "logo.png used as favicon.",
+     "recommendation": "Ship a 32px/180px favicon set (< 10 KB).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "favicon < 10 KB"
+    },
+    {
+     "title": "Hero dominates mobile fold",
+     "severity": "Low",
+     "description": "~70% of 375x812 fold on article pages.",
+     "recommendation": "Constrain hero aspect ratio on mobile.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "H1 + first paragraph visible above mobile fold"
+    }
+   ]
+  }
+ ],
+ "keyword_opportunities": {
+  "data_source": "gsc",
+  "note": "Impressions/clicks/position from Search Console export Queries.csv (query-level, last export). Search volume and difficulty unmeasured (null).",
+  "items": [
+   {
+    "keyword": "leading without authority summary",
+    "cluster": "leadership",
+    "intent": "informational-book-summary",
+    "est_difficulty": "medium (Blinkist, Shortform, publisher pages hold top slots)",
+    "opportunity": "high",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 18.11,
+    "current_ranking": "https://summaries.muthu.co/posts/leadership_and_influence/leading-without-authority",
+    "impressions_90d_or_export_period": 1429,
+    "clicks": 1,
+    "ctr": "0.07%",
+    "serp_features": "organic; summary/PDF-summary results",
+    "recommended_action": "Rewrite title/meta to lead with 'Leading Without Authority summary: Co-Elevation key takeaways'; add TL;DR, 5 key ideas, FAQ; push internal links from leadership hub and Ferrazzi author page",
+    "target_url": "https://summaries.muthu.co/posts/leadership_and_influence/leading-without-authority",
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "pattern language",
+    "cluster": "architecture",
+    "intent": "informational-entity",
+    "est_difficulty": "high (Wikipedia, Harvard GSD, academic)",
+    "opportunity": "high",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 8.58,
+    "current_ranking": "https://summaries.muthu.co/posts/architecture_and_urban_planning/a-pattern-language",
+    "impressions_90d_or_export_period": 1436,
+    "clicks": 0,
+    "ctr": "0%",
+    "serp_features": "organic; Wikipedia dominant",
+    "recommended_action": "Page is on page 1 yet 0 clicks: title/snippet mismatched to a head term. Retitle 'A Pattern Language (Christopher Alexander): Summary of the 253 patterns'; add 'what is a pattern language' definition block and software-design-patterns section",
+    "target_url": "https://summaries.muthu.co/posts/architecture_and_urban_planning/a-pattern-language",
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "andrew norton diana",
+    "cluster": "biographies",
+    "intent": "navigational/informational-book",
+    "est_difficulty": "low",
+    "opportunity": "high",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 6.86,
+    "current_ranking": "https://summaries.muthu.co/posts/biographies/diana-her-true-story",
+    "impressions_90d_or_export_period": 846,
+    "clicks": 8,
+    "ctr": "0.95%",
+    "serp_features": "organic",
+    "recommended_action": "Improve title/snippet with 'Diana: Her True Story' author and book-edition cues; add 'About the book / author (Andrew Morton)' block, spelling variant handling (Norton vs Morton); link from biographies hub",
+    "target_url": "https://summaries.muthu.co/posts/biographies/diana-her-true-story",
+    "data_source": "gsc",
+    "note": "Query misspells Morton; add alias text naturally"
+   },
+   {
+    "keyword": "andrew norton diana book",
+    "cluster": "biographies",
+    "intent": "informational-book",
+    "est_difficulty": "low",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 6.67,
+    "current_ranking": "https://summaries.muthu.co/posts/biographies/diana-her-true-story",
+    "impressions_90d_or_export_period": 202,
+    "clicks": 5,
+    "ctr": "2.48%",
+    "serp_features": "organic",
+    "recommended_action": "Same page as above; do not create a second page (cannibalisation risk)",
+    "target_url": "https://summaries.muthu.co/posts/biographies/diana-her-true-story",
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "passionate marriage summary",
+    "cluster": "relationships",
+    "intent": "informational-book-summary",
+    "est_difficulty": "medium",
+    "opportunity": "high",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 9.9,
+    "current_ranking": "https://summaries.muthu.co/posts/marriage_and_relationships/passionate-marriage",
+    "impressions_90d_or_export_period": 319,
+    "clicks": 5,
+    "ctr": "1.57%",
+    "serp_features": "organic; Goodreads, publisher",
+    "recommended_action": "Strengthen title/meta with 'differentiation of self' hook; add key-ideas list and exercises section; FAQ block",
+    "target_url": "https://summaries.muthu.co/posts/marriage_and_relationships/passionate-marriage",
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "love must be tough summary",
+    "cluster": "relationships",
+    "intent": "informational-book-summary",
+    "est_difficulty": "low-medium",
+    "opportunity": "high",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 9.31,
+    "current_ranking": "https://summaries.muthu.co/posts/marriage_and_relationships/love-must-be-tough",
+    "impressions_90d_or_export_period": 202,
+    "clicks": 3,
+    "ctr": "1.49%",
+    "serp_features": "organic",
+    "recommended_action": "Title/meta refresh; add TL;DR and quotes-free key-lessons list",
+    "target_url": "https://summaries.muthu.co/posts/marriage_and_relationships/love-must-be-tough",
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "the power of logical thinking",
+    "cluster": "decision-making",
+    "intent": "informational-book",
+    "est_difficulty": "low-medium",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 11.47,
+    "current_ranking": "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/the-power-of-logical-thinking",
+    "impressions_90d_or_export_period": 164,
+    "clicks": 3,
+    "ctr": "1.83%",
+    "serp_features": "organic",
+    "recommended_action": "Add 'summary' + author (Marilyn vos Savant) cues in title; add key examples",
+    "target_url": "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/the-power-of-logical-thinking",
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "the decision book summary",
+    "cluster": "decision-making",
+    "intent": "informational-book-summary",
+    "est_difficulty": "medium (Shortform, getAbstract, Actionable Books)",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 12.05,
+    "current_ranking": "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/the-decision-book",
+    "impressions_90d_or_export_period": 111,
+    "clicks": 0,
+    "ctr": "0%",
+    "serp_features": "organic; summary sites",
+    "recommended_action": "Add a model-by-model table (50 models; highlight Eisenhower, Swiss Cheese, Personal Performance); unique angle vs paywalled summaries",
+    "target_url": "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/the-decision-book",
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "the salt fix summary",
+    "cluster": "health",
+    "intent": "informational-book-summary",
+    "est_difficulty": "low-medium",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 10.55,
+    "current_ranking": "https://summaries.muthu.co/posts/health_and_wellness/the-salt-fix",
+    "impressions_90d_or_export_period": 125,
+    "clicks": 1,
+    "ctr": "0.8%",
+    "serp_features": "organic",
+    "recommended_action": "Title/meta refresh; add key claims vs evidence caveat (YMYL: add medical disclaimer and reviewer note)",
+    "target_url": "https://summaries.muthu.co/posts/health_and_wellness/the-salt-fix",
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "the recognitions summary",
+    "cluster": "greatest-novels",
+    "intent": "informational-literary",
+    "est_difficulty": "medium (SparkNotes-style, Wikipedia)",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 9.49,
+    "current_ranking": "https://summaries.muthu.co/posts/greatest_novels/the-recognitions",
+    "impressions_90d_or_export_period": 85,
+    "clicks": 0,
+    "ctr": "0%",
+    "serp_features": "organic",
+    "recommended_action": "Add plot overview, themes, characters, ending-explained sections; consolidate with bare 'the recognitions' query (87 imp, pos 13.36) on the same URL",
+    "target_url": "https://summaries.muthu.co/posts/greatest_novels/the-recognitions",
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "the obscene bird of night summary",
+    "cluster": "greatest-novels",
+    "intent": "informational-literary",
+    "est_difficulty": "low",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 14.19,
+    "current_ranking": "https://summaries.muthu.co/posts/greatest_novels/the-obscene-bird-of-night",
+    "impressions_90d_or_export_period": 80,
+    "clicks": 6,
+    "ctr": "7.5%",
+    "serp_features": "organic",
+    "recommended_action": "Already converting; add themes/characters sections and move up to top 10; template to other Latin American novels",
+    "target_url": "https://summaries.muthu.co/posts/greatest_novels/the-obscene-bird-of-night",
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "three pillars of zen summary",
+    "cluster": "spirituality",
+    "intent": "informational-book-summary",
+    "est_difficulty": "low-medium",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 10.54,
+    "current_ranking": "https://summaries.muthu.co/posts/spirituality_and_meaning/the-three-pillars-of-zen",
+    "impressions_90d_or_export_period": 78,
+    "clicks": 0,
+    "ctr": "0%",
+    "serp_features": "organic",
+    "recommended_action": "Add chapter-level takeaways + glossary (zazen, koan, satori); retitle",
+    "target_url": "https://summaries.muthu.co/posts/spirituality_and_meaning/the-three-pillars-of-zen",
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "the mind of the strategist summary",
+    "cluster": "decision-making",
+    "intent": "informational-book-summary",
+    "est_difficulty": "low-medium",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 9,
+    "current_ranking": "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/the-mind-of-the-strategist",
+    "impressions_90d_or_export_period": 70,
+    "clicks": 2,
+    "ctr": "2.86%",
+    "serp_features": "organic",
+    "recommended_action": "Title refresh; add 'Kenichi Ohmae 3Cs' framework block",
+    "target_url": "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/the-mind-of-the-strategist",
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "the new rules of marriage summary",
+    "cluster": "relationships",
+    "intent": "informational-book-summary",
+    "est_difficulty": "low",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 8.69,
+    "current_ranking": "https://summaries.muthu.co/posts/marriage_and_relationships/the-new-rules-of-marriage",
+    "impressions_90d_or_export_period": 65,
+    "clicks": 0,
+    "ctr": "0%",
+    "serp_features": "organic",
+    "recommended_action": "Title/meta refresh with Terrence Real; page-1 but zero clicks",
+    "target_url": "https://summaries.muthu.co/posts/marriage_and_relationships/the-new-rules-of-marriage",
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "quit like a millionaire summary",
+    "cluster": "finance",
+    "intent": "informational-book-summary",
+    "est_difficulty": "medium",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 14.59,
+    "current_ranking": "https://summaries.muthu.co/posts/wealth_and_finance/quit-like-a-millionaire",
+    "impressions_90d_or_export_period": 58,
+    "clicks": 2,
+    "ctr": "3.45%",
+    "serp_features": "organic",
+    "recommended_action": "Add FIRE-related FAQ (what is FIRE, how much to retire early); internal link from wealth hub",
+    "target_url": "https://summaries.muthu.co/posts/wealth_and_finance/quit-like-a-millionaire",
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "patrick lencioni",
+    "cluster": "leadership",
+    "intent": "navigational/author",
+    "est_difficulty": "high (author site, Wikipedia)",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 9.49,
+    "current_ranking": "https://summaries.muthu.co/posts/leadership_and_influence/the-five-dysfunctions-of-a-team",
+    "impressions_90d_or_export_period": 99,
+    "clicks": 0,
+    "ctr": "0%",
+    "serp_features": "organic",
+    "recommended_action": "Strengthen author page /authors/patrick-lencioni: add bio, list of all Lencioni summaries, link to Five Dysfunctions of a Team",
+    "target_url": "https://summaries.muthu.co/posts/leadership_and_influence/the-five-dysfunctions-of-a-team",
+    "data_source": "gsc",
+    "note": "Author page is the better landing target; verify it exists"
+   },
+   {
+    "keyword": "rohinton mistry",
+    "cluster": "greatest-novels",
+    "intent": "navigational/author",
+    "est_difficulty": "high",
+    "opportunity": "low-medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": 9.25,
+    "current_ranking": null,
+    "impressions_90d_or_export_period": 89,
+    "clicks": 0,
+    "ctr": "0%",
+    "serp_features": "organic",
+    "recommended_action": "Create/expand author page with all Mistry titles reviewed; thin author pages (<300 words) flagged in crawl",
+    "target_url": null,
+    "data_source": "gsc",
+    "note": ""
+   },
+   {
+    "keyword": "joel greenblatt and [name] (62 query variants, 3,787 impressions combined)",
+    "cluster": "finance",
+    "intent": "name-pair/entity (likely scraped co-mention)",
+    "est_difficulty": "n/a",
+    "opportunity": "low",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": "~6.9-10.6 (varied)",
+    "current_ranking": "https://summaries.muthu.co/posts/wealth_and_finance/the-little-book-that-still-beats-the-market",
+    "impressions_90d_or_export_period": 3787,
+    "clicks": 0,
+    "ctr": "0%",
+    "serp_features": "none",
+    "recommended_action": "Low-value, zero-click long tail that suggests a page lists many names beside Greenblatt. Do not chase. Check which page matches; if boilerplate, reduce name lists, and keep Greenblatt content on The Little Book That Still Beats the Market page",
+    "target_url": "https://summaries.muthu.co/posts/wealth_and_finance/the-little-book-that-still-beats-the-market",
+    "data_source": "gsc",
+    "note": "Aggregated, position range from export; noise-prone"
+   },
+   {
+    "keyword": "free book summaries",
+    "cluster": "hub",
+    "intent": "commercial-investigation",
+    "est_difficulty": "high (listicles, Four Minute Books, SoBrief, QuickRead)",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "listicles; brand sites",
+    "recommended_action": "Homepage/about: add positioning copy (free, no signup, 900+ titles, ASD-STE100 plain English) and a /how-we-write page",
+    "target_url": "https://summaries.muthu.co/",
+    "data_source": "websearch_serp_inference"
+   },
+   {
+    "keyword": "book summaries by category / nonfiction book summaries list",
+    "cluster": "hub",
+    "intent": "navigational-commercial",
+    "est_difficulty": "high",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "brand sites",
+    "recommended_action": "Build 5-8 priority category hubs with intro copy, top picks, and reading-order",
+    "target_url": "https://summaries.muthu.co/categories",
+    "data_source": "websearch_serp_inference"
+   },
+   {
+    "keyword": "blinkist alternatives free",
+    "cluster": "hub",
+    "intent": "commercial",
+    "est_difficulty": "high",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "listicles (MakeUseOf etc.)",
+    "recommended_action": "Write 'Free Blinkist alternative' comparison page (honest scope: full-length plain-English text, no app/audio)",
+    "target_url": "new page",
+    "data_source": "websearch_serp_inference"
+   },
+   {
+    "keyword": "shortform vs blinkist (and free alternative)",
+    "cluster": "hub",
+    "intent": "commercial-comparison",
+    "est_difficulty": "very high (brand-owned content)",
+    "opportunity": "low",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "brand blog posts",
+    "recommended_action": "Low priority; capture via alternatives page instead",
+    "target_url": "new page",
+    "data_source": "websearch_serp_inference"
+   },
+   {
+    "keyword": "best books on leadership summaries",
+    "cluster": "leadership",
+    "intent": "commercial-investigation",
+    "est_difficulty": "medium-high",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "listicles",
+    "recommended_action": "Leadership hub page ranking top 15 books with one-line takeaways",
+    "target_url": "https://summaries.muthu.co/categories/leadership-and-influence",
+    "data_source": "websearch_serp_inference"
+   },
+   {
+    "keyword": "best value investing books summary",
+    "cluster": "finance",
+    "intent": "commercial-investigation",
+    "est_difficulty": "medium-high",
+    "opportunity": "medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "listicles; Blinkist/Shortform pages for Greenblatt",
+    "recommended_action": "Wealth hub plus 'value investing reading path' linking Little Book trio (Greenblatt, Common Sense Investing, Value Investing)",
+    "target_url": "https://summaries.muthu.co/categories/wealth-and-finance",
+    "data_source": "websearch_serp_inference"
+   }
+  ]
+ },
+ "paa_and_questions": {
+  "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+  "items": [
+   {
+    "question": "What is the central idea of Leading Without Authority (co-elevation)?",
+    "source_type": "autocomplete_or_forum",
+    "intent": "informational",
+    "funnel_stage": "awareness",
+    "answered_on_site": "partial",
+    "target_url": "https://summaries.muthu.co/posts/leadership_and_influence/leading-without-authority",
+    "serp_format": "paragraph + list"
+   },
+   {
+    "question": "What is a pattern language and how is it used in software design?",
+    "source_type": "inferred_question",
+    "intent": "informational",
+    "funnel_stage": "awareness",
+    "answered_on_site": "partial",
+    "target_url": "https://summaries.muthu.co/posts/architecture_and_urban_planning/a-pattern-language",
+    "serp_format": "definition paragraph"
+   },
+   {
+    "question": "How many patterns are in A Pattern Language?",
+    "source_type": "inferred_question",
+    "intent": "informational",
+    "funnel_stage": "awareness",
+    "answered_on_site": "verify",
+    "target_url": "a-pattern-language (answer: 253)",
+    "serp_format": "featured snippet/short answer"
+   },
+   {
+    "question": "What is differentiation of self in Passionate Marriage?",
+    "source_type": "inferred_question",
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "answered_on_site": "partial",
+    "target_url": "https://summaries.muthu.co/posts/marriage_and_relationships/passionate-marriage",
+    "serp_format": "paragraph"
+   },
+   {
+    "question": "What are the 50 models in The Decision Book?",
+    "source_type": "inferred_question",
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "answered_on_site": "unknown",
+    "target_url": "https://summaries.muthu.co/posts/decision_making_and_critical_thinking/the-decision-book",
+    "serp_format": "list/table"
+   },
+   {
+    "question": "Is the Magic Formula in The Little Book That Beats the Market still worth using?",
+    "source_type": "inferred_question",
+    "intent": "informational/commercial",
+    "funnel_stage": "consideration",
+    "answered_on_site": "unknown",
+    "target_url": "https://summaries.muthu.co/posts/wealth_and_finance/the-little-book-that-still-beats-the-market",
+    "serp_format": "paragraph"
+   },
+   {
+    "question": "Are there free alternatives to Blinkist?",
+    "source_type": "autocomplete_or_forum",
+    "intent": "commercial",
+    "funnel_stage": "consideration",
+    "answered_on_site": "no",
+    "target_url": "new page",
+    "serp_format": "listicle"
+   },
+   {
+    "question": "How are the summaries on this site written (human or AI)?",
+    "source_type": "inferred_question",
+    "intent": "navigational/trust",
+    "funnel_stage": "consideration",
+    "answered_on_site": "partial (about page thin)",
+    "target_url": "https://summaries.muthu.co/about",
+    "serp_format": "paragraph"
+   },
+   {
+    "question": "Is Shortform worth it compared to free summaries?",
+    "source_type": "autocomplete_or_forum",
+    "intent": "commercial",
+    "funnel_stage": "decision",
+    "answered_on_site": "no",
+    "target_url": "new page",
+    "serp_format": "comparison table"
+   },
+   {
+    "question": "Are the Salt Fix claims backed by evidence?",
+    "source_type": "inferred_question",
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "answered_on_site": "unknown",
+    "target_url": "https://summaries.muthu.co/posts/health_and_wellness/the-salt-fix",
+    "serp_format": "paragraph"
+   },
+   {
+    "question": "What is the ending of The Obscene Bird of Night explained?",
+    "source_type": "inferred_question",
+    "intent": "informational",
+    "funnel_stage": "awareness",
+    "answered_on_site": "unknown",
+    "target_url": "https://summaries.muthu.co/posts/greatest_novels/the-obscene-bird-of-night",
+    "serp_format": "paragraph"
+   },
+   {
+    "question": "Which Patrick Lencioni book should I read first?",
+    "source_type": "inferred_question",
+    "intent": "commercial",
+    "funnel_stage": "consideration",
+    "answered_on_site": "no",
+    "target_url": "author page",
+    "serp_format": "list"
+   }
+  ]
+ },
+ "competitor_comparison": {
+  "selection_method": "Competitors named in WebSearch SERPs; not fetched",
+  "competitors": [
+   {
+    "name": "Four Minute Books (fourminutebooks.com)",
+    "selection_method": "Named repeatedly in free-summary listicles in the 'free book summaries website' SERP; not directly fetched",
+    "notes": {
+     "landing_pages": "1,200+ summaries (per listicle)",
+     "depth": "Short, ~4 min, one-page per book",
+     "proof": "Established brand, mentioned by multiple roundups",
+     "schema": "not checked",
+     "tools_assets": "free PDFs/ newsletter (per listicles; unverified)",
+     "pricing_clarity": "Free"
+    }
+   },
+   {
+    "name": "SoBrief (sobrief.com)",
+    "selection_method": "Listed as a large free text/audio directory in the same SERP; not fetched",
+    "notes": {
+     "landing_pages": "very large directory",
+     "depth": "Text + audio, chapter-style",
+     "proof": "Frequently cited as one of the largest free sites",
+     "schema": "not checked",
+     "tools_assets": "audio",
+     "pricing_clarity": "Free"
+    }
+   },
+   {
+    "name": "Shortform / Blinkist (paid)",
+    "selection_method": "Top organic domains for 'leading without authority summary' and 'the decision book summary' and 'little book that beats the market summary'",
+    "notes": {
+     "landing_pages": "1,000-1,500 (Shortform) / ~6,500 (Blinkist) titles per vendor claims",
+     "depth": "Shortform deepest, with commentary/exercises; Blinkist short",
+     "proof": "App store reviews, brand",
+     "schema": "not checked",
+     "tools_assets": "apps, audio, PDF",
+     "pricing_clarity": "Paywalled (~$24/mo Shortform per a review)"
+    }
+   },
+   {
+    "name": "This site",
+    "selection_method": "Target",
+    "notes": {
+     "landing_pages": "~916 summaries across 39 categories",
+     "depth": "Full text, plain English",
+     "proof": "Author pages are thin (<300 words), about page is thin",
+     "schema": "not assessed here",
+     "tools_assets": "none (no audio/PDF/quiz)",
+     "pricing_clarity": "Free, not stated prominently"
+    }
+   }
+  ]
+ },
+ "content_gaps": [
+  {
+   "topic": "Title/snippet optimisation for page-1 zero-click pages (pattern language, leading without authority, passionate marriage etc.)",
+   "gap_type": "on-page/CTR",
+   "funnel_stage": "consideration",
+   "why_it_matters": "1,400+ impressions at pos 8.6 and 0 clicks; fastest traffic win",
+   "recommended_format": "Rewrite title and meta; add TL;DR block",
+   "priority": "P1",
+   "effort": "S"
+  },
+  {
+   "topic": "Category hubs for top 6-8 categories",
+   "gap_type": "architecture/hub",
+   "funnel_stage": "awareness-consideration",
+   "why_it_matters": "Category pages are unlikely to carry intro/curation; hubs capture 'best X books' queries",
+   "recommended_format": "Hub page with intro, ranked picks, reading path",
+   "priority": "P1",
+   "effort": "M"
+  },
+  {
+   "topic": "Author hub pages are thin (<300 words)",
+   "gap_type": "entity/content",
+   "funnel_stage": "awareness",
+   "why_it_matters": "Author queries (Lencioni, Mistry, Shane Parrish) rank pos 7-9 yet 0 clicks",
+   "recommended_format": "Expand to bio + all summaries + links",
+   "priority": "P1",
+   "effort": "M"
+  },
+  {
+   "topic": "Free-alternative/comparison page",
+   "gap_type": "commercial",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Capture 'free Blinkist alternative' intent; pitch plain-English full text",
+   "recommended_format": "Comparison page, honest limits",
+   "priority": "P2",
+   "effort": "S"
+  },
+  {
+   "topic": "Site trust: about/how-we-write page (E-E-A-T)",
+   "gap_type": "trust",
+   "funnel_stage": "decision",
+   "why_it_matters": "Summaries of summaries criticism in SERPs; show method and sources",
+   "recommended_format": "About page with method, sourcing, update policy",
+   "priority": "P2",
+   "effort": "S"
+  },
+  {
+   "topic": "Model/framework tables for framework books (Decision Book, Mind of the Strategist)",
+   "gap_type": "depth",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Differentiates from paywalled competitors",
+   "recommended_format": "Table/list inside post",
+   "priority": "P2",
+   "effort": "M"
+  },
+  {
+   "topic": "Name-pair noise (Greenblatt + executives)",
+   "gap_type": "cleanup/cannibalisation",
+   "funnel_stage": "n/a",
+   "why_it_matters": "62 queries with zero clicks suggest boilerplate name lists; dilutes relevance",
+   "recommended_format": "Audit source page; trim",
+   "priority": "P3",
+   "effort": "S"
+  },
+  {
+   "topic": "Reading-path/topic bundles (value investing trio, relationships)",
+   "gap_type": "internal linking",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Raises pages per session and spreads authority",
+   "recommended_format": "Curated path posts",
+   "priority": "P2",
+   "effort": "M"
+  }
+ ],
+ "ai_readiness": {
+  "summary": "Crawlable SSR site, all AI bots allowed; weak entity signals.",
+  "score": 66,
+  "citability_score": 72,
+  "agentic_fraction": "Not measured (PSI 429)",
+  "llms_txt": "Missing",
+  "crawlers": {
+   "robots": "single User-agent:* Allow:/ ; disallows only /search.json,/listings.json; no named AI bot rules",
+   "OAI-SearchBot": "allowed",
+   "Claude-SearchBot": "allowed",
+   "PerplexityBot": "allowed",
+   "GPTBot/ClaudeBot/Google-Extended/Applebot-Extended/CCBot": "allowed (training; optional)",
+   "rsl": "none"
+  }
+ },
+ "assistant_visibility": {
+  "tested_date": "2026-12-08",
+  "recheck_date": "2027-01-07",
+  "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+  "disclaimer": "Point-in-time; results vary by model, session, location.",
+  "queries": [
+   {
+    "query": "passionate marriage summary Schnarch",
+    "type": "use-case",
+    "appeared": "Yes",
+    "domain_cited": "Yes",
+    "sources": [
+     "summaries.muthu.co/posts/marriage_and_relationships/passionate-marriage",
+     "goodreads",
+     "metapsychology.net",
+     "sheknows",
+     "wwnorton"
+    ],
+    "factual_errors": "none noted"
+   },
+   {
+    "query": "the mind of the strategist summary",
+    "type": "category",
+    "appeared": "Yes",
+    "domain_cited": "Yes",
+    "sources": [
+     "summaries.muthu.co/posts/decision_making_and_critical_thinking/the-mind-of-the-strategist",
+     "supersummary",
+     "slideshare",
+     "press.princeton.edu"
+    ],
+    "factual_errors": "none"
+   },
+   {
+    "query": "love must be tough summary James Dobson key ideas",
+    "type": "use-case",
+    "appeared": "Yes",
+    "domain_cited": "Yes",
+    "sources": [
+     "summaries.muthu.co/posts/marriage_and_relationships/love-must-be-tough",
+     "shortform",
+     "goodreads"
+    ],
+    "factual_errors": "none; source ambiguity on scope (marriage vs families) is in third-party summaries"
+   },
+   {
+    "query": "quit like a millionaire summary",
+    "type": "category",
+    "appeared": "No",
+    "domain_cited": "No",
+    "sources": [
+     "blinkist",
+     "shortform",
+     "fourminutebooks",
+     "audible",
+     "penguinrandomhouse"
+    ],
+    "factual_errors": "n/a"
+   },
+   {
+    "query": "summaries.muthu.co book summaries",
+    "type": "brand",
+    "appeared": "No",
+    "domain_cited": "No",
+    "sources": [
+     "ashishb.net",
+     "jamesclear.com",
+     "fourminutebooks.com",
+     "smallbiztrends"
+    ],
+    "factual_errors": "n/a; brand/domain not resolved"
+   }
+  ]
+ },
+ "offsite_entity": {
+  "canonical_name": "Book Summaries (summaries.muthu.co)",
+  "alternate_names": [],
+  "profiles": [],
+  "fact_contradictions": [
+   "Homepage: 36 categories; sitemap: 37 category URLs",
+   "/about: every summary lists sources; 96/916 do"
+  ]
+ },
+ "fix_kit": {
+  "fixes_dir": "fixes/",
+  "unconfirmed_facts": [
+   "TO CONFIRM: sameAs profile URLs for Muthu",
+   "TO CONFIRM: founder relation and jobTitle",
+   "TO CONFIRM: /profile.jpg is the owner photo",
+   "TO CONFIRM: original publish dates (git first-commit is a proxy)",
+   "TO CONFIRM: AI-training policy for Content-Signal (ai-train placeholder)",
+   "TO CONFIRM: claims marked in 04-titles-and-descriptions.csv"
+  ],
+  "files": [
+   {
+    "filename": "01-organization-person-schema.jsonld",
+    "type": "jsonld",
+    "title": "Organization + Person @graph",
+    "target": "layouts/_partials/head.html",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "02-article-book-schema.jsonld",
+    "type": "jsonld",
+    "title": "Article + Book example (4DX)",
+    "target": "layouts/_partials/head.html",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "03-llms.txt",
+    "type": "txt",
+    "title": "Draft llms.txt",
+    "target": "static/llms.txt",
+    "impact": "Low",
+    "effort": "Low",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "03-robots.txt",
+    "type": "txt",
+    "title": "robots.txt with Content-Signal draft",
+    "target": "static/robots.txt",
+    "impact": "Low",
+    "effort": "Low",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "04-titles-and-descriptions.csv",
+    "type": "csv",
+    "title": "13 title/description rewrites",
+    "target": "front matter pagetitle/description",
+    "impact": "High",
+    "effort": "Low",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "05-copy-and-offsite.md",
+    "type": "md",
+    "title": "Copy + template changes",
+    "target": "content/about, layouts",
+    "impact": "High",
+    "effort": "Low",
+    "ready_to_paste": false
+   }
+  ]
+ },
+ "supplementary": {
+  "backlinks": {
+   "tier": 0,
+   "source": "Common Crawl Web Graph cc-main-2026-sep-oct-nov",
+   "health_score": null,
+   "health_score_status": "INSUFFICIENT DATA",
+   "domains": {
+    "summaries.muthu.co": {
+     "in_crawl": false,
+     "in_rankings": false,
+     "pagerank": null,
+     "harmonic_centrality": null,
+     "confidence": 0.5
+    },
+    "muthu.co": {
+     "in_crawl": true,
+     "in_rankings": true,
+     "pagerank": 1.9665654036814005e-08,
+     "pagerank_rank": 1852179,
+     "harmonic_centrality": 14321975.0,
+     "harmonic_centrality_rank": 1950817,
+     "n_hosts": 8,
+     "confidence": 0.5
+    }
+   },
+   "unavailable": [
+    "DA/PA",
+    "Spam Score",
+    "referring domain count",
+    "anchor text",
+    "toxic ratio",
+    "link velocity",
+    "follow/nofollow",
+    "geo",
+    "Bing data",
+    "DataForSEO"
+   ],
+   "findings": [
+    {
+     "priority": "High",
+     "text": "summaries.muthu.co absent from CC host graph; no measurable link authority at host level"
+    },
+    {
+     "priority": "Medium",
+     "text": "Parent muthu.co has weak-moderate presence (HC rank ~1.95M); subdomain may inherit little"
+    },
+    {
+     "priority": "Low",
+     "text": "Add Moz/Bing keys or DataForSEO for referring domains"
+    }
+   ]
+  },
+  "sxo": {
+   "sxo": {
+    "queries_analyzed": [
+     {
+      "query": "andrew norton diana",
+      "impressions": 846,
+      "clicks": 8,
+      "position": 6.86,
+      "serp_dominant_type": "news/entity-informational",
+      "confidence": 0.6,
+      "target_page": "/posts/biographies/diana-her-true-story/",
+      "page_type": "book-summary",
+      "mismatch": "HIGH",
+      "note": "misspelling of Andrew Morton; page has no 'Norton'"
+     },
+     {
+      "query": "passionate marriage summary",
+      "impressions": 319,
+      "clicks": 5,
+      "position": 9.9,
+      "serp_dominant_type": "product/book-entity",
+      "confidence": 0.55,
+      "target_page": "/posts/marriage_and_relationships/passionate-marriage/",
+      "page_type": "book-summary",
+      "mismatch": "MEDIUM",
+      "note": "ambiguous: Schnarch vs Baker book; only 2 H2s"
+     },
+     {
+      "query": "leading without authority summary",
+      "impressions": 1429,
+      "clicks": 1,
+      "position": 18.11,
+      "serp_dominant_type": "book-summary",
+      "confidence": 0.65,
+      "target_page": "/posts/leadership_and_influence/leading-without-authority/",
+      "page_type": "book-summary",
+      "mismatch": "ALIGNED",
+      "note": "outclassed by Blinkist/Shortform; page 2"
+     }
+    ],
+    "persona_avg": {
+     "diana": 53.75,
+     "passionate_marriage": 54.25,
+     "leading_without_authority": 56.7
+    },
+    "sxo_gap_score_est": {
+     "diana": 58,
+     "passionate_marriage": 52,
+     "leading_without_authority": 55
+    },
+    "findings": [
+     {
+      "sev": "HIGH",
+      "t": "Diana page misses entity/misspelling intent"
+     },
+     {
+      "sev": "HIGH",
+      "t": "Leading Without Authority 1429 impr at 0.07% CTR, pos 18"
+     },
+     {
+      "sev": "MEDIUM",
+      "t": "Passionate Marriage thin structure and ambiguity"
+     },
+     {
+      "sev": "MEDIUM",
+      "t": "Formulaic titles, no FAQ/author entity pages"
+     },
+     {
+      "sev": "LOW",
+      "t": "Chapter/PDF long-tail demand"
+     },
+     {
+      "sev": "LOW",
+      "t": "Classic titles at pos 47-51"
+     }
+    ],
+    "question_signals": {
+     "source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+     "questions": [
+      "Who is Andrew Morton?",
+      "How did Morton get Diana's story?",
+      "Is Diana: Her True Story accurate?",
+      "Is Passionate Marriage worth reading?",
+      "What is the main idea of Passionate Marriage?",
+      "What is co-elevation?"
+     ]
+    },
+    "limitations": "No live SERP features; estimates; 3 queries; freshness not assessed"
+   }
+  },
+  "visual_mobile": {
+   "visual_mobile": {
+    "horizontal_overflow": false,
+    "viewport_meta": "width=device-width,initial-scale=1",
+    "body_font_px": 16,
+    "min_font_px": 14,
+    "touch_targets": {
+     "home_links_under_48px": "102/158",
+     "article_links_under_48px": "12/20",
+     "under_24px": [
+      "article author link 100x22"
+     ]
+    },
+    "sandbox": true
+   }
+  }
+ },
+ "limitations": [
+  "Crawl partial: 100 of 1,074 sitemap URLs; site-wide counts from crawl are lower bounds (source-tree counts are complete).",
+  "No GSC API/GA4/CrUX; GSC data is a static query export without page mapping.",
+  "Performance is lab-only (local Lighthouse, single run); LCP/INP/CLS values not extracted.",
+  "Backlinks: Common Crawl only; summaries.muthu.co not in host graph.",
+  "WebSearch hides live PAA/SERP features."
+ ],
+ "recheck": {
+  "target_date": "2027-01-07",
+  "checks": [
+   "Re-run 5 grounding queries",
+   "GSC CTR for the 13 rewritten URLs vs 0.23% baseline",
+   "Rich Results Test: datePublished present",
+   "curl -sI for HSTS if CDN added",
+   "Lighthouse mobile on a-pattern-language >= 90"
+  ]
+ },
+ "action_plan": {
+  "phases": [
+   {
+    "name": "Phase 1: Critical Fixes",
+    "timeframe": "Week 1",
+    "items": [
+     "Reword /about sources claim",
+     "Apply 13 title/description rewrites",
+     "Shorten post title template"
+    ]
+   },
+   {
+    "name": "Phase 2: High-Impact Improvements",
+    "timeframe": "Weeks 2-3",
+    "items": [
+     "Backfill date: from git; emit datePublished; git-based lastmod",
+     "Fix duplicate H1 in older posts",
+     "Eager-load first card; self-host font; cap hero size"
+    ]
+   },
+   {
+    "name": "Phase 3: Content & Authority",
+    "timeframe": "Month 2",
+    "items": [
+     "Rewrite top-impression older posts with sources",
+     "Category hub pillar intros",
+     "Expand /about + sameAs; brand line"
+    ]
+   },
+   {
+    "name": "Phase 4: Monitoring & Iteration",
+    "timeframe": "Ongoing",
+    "items": [
+     "CDN for headers/cache",
+     "IndexNow",
+     "30-day recheck 2027-01-07"
+    ]
+   }
+  ]
+ },
+ "artifacts": {
+  "findings_dir": "findings/",
+  "screenshots_dir": "screenshots/",
+  "fixes_dir": "fixes/"
+ }
+}

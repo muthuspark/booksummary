@@ -1,0 +1,12 @@
+{"score":72,"pages_checked":["/","/about/","/categories/biographies/","diana-her-true-story","the-4-disciplines-of-execution","quit-like-a-millionaire"],
+"detected":["Organization","Person","WebSite","Article","Book","BreadcrumbList","CollectionPage","AboutPage"],
+"findings":[
+{"severity":"high","issue":"Article missing datePublished; dateModified from bulk-release lastmod","file":"layouts/_partials/head.html"},
+{"severity":"medium","issue":"Book authors lack @id; entities not in single @graph"},
+{"severity":"medium","issue":"Person/Organization lack sameAs, jobTitle, description"},
+{"severity":"medium","issue":"Headline may exceed 110 chars for multi-author titles"},
+{"severity":"low","issue":"Breadcrumb last name includes 'by Author'; one crumb per category"},
+{"severity":"low","issue":"No SearchAction (unused by Google); duplicate Org/Person per page"},
+{"severity":"info","issue":"No FAQPage/HowTo present"}],
+"unconfirmed_facts":["Org/Person sameAs","Person jobTitle","Org foundingDate","article publish dates","book ISBNs","founder relation"],
+"fixes":["fixes/01-organization-person-schema.jsonld","fixes/02-article-book-schema.jsonld"]}

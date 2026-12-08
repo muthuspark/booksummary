@@ -1,0 +1,42 @@
+{
+  "results": [
+    {
+      "source": "local-mobile",
+      "requested_url": "https://summaries.muthu.co/posts/greatest_novels/1984",
+      "final_url": "https://summaries.muthu.co/posts/greatest_novels/1984/",
+      "lighthouse_version": "13.5.0",
+      "fetch_time": "2026-12-08T01:37:47.118Z",
+      "form_factor": "mobile",
+      "host_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/139.0.0.0 Safari/537.36",
+      "fraction": {
+        "available": false
+      },
+      "error": null,
+      "categories": {
+        "performance": {
+          "title": "Performance",
+          "score": 0.96
+        }
+      }
+    },
+    {
+      "source": "local-desktop",
+      "requested_url": "https://summaries.muthu.co/posts/greatest_novels/1984",
+      "final_url": "https://summaries.muthu.co/posts/greatest_novels/1984/",
+      "lighthouse_version": "13.5.0",
+      "fetch_time": "2026-12-08T01:38:00.251Z",
+      "form_factor": "desktop",
+      "host_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/139.0.0.0 Safari/537.36",
+      "fraction": {
+        "available": false
+      },
+      "error": null,
+      "categories": {
+        "performance": {
+          "title": "Performance",
+          "score": 1
+        }
+      }
+    }
+  ]
+}

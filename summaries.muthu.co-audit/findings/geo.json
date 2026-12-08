@@ -1,0 +1,19 @@
+{"geo_score":66,"citability_score":72,"dimensions":{"citability":72,"structural_readability":78,"multi_modal":65,"authority_brand":45,"technical_accessibility":72},
+"ai_crawlers":{"robots":"single User-agent:* Allow:/ ; disallows only /search.json,/listings.json; no named AI bot rules","OAI-SearchBot":"allowed","Claude-SearchBot":"allowed","PerplexityBot":"allowed","GPTBot/ClaudeBot/Google-Extended/Applebot-Extended/CCBot":"allowed (training; optional)","rsl":"none"},
+"llms_txt":{"status":"missing (404)","severity":"Low"},
+"findings":[
+{"sev":"Medium","item":"Author entity thin: Person schema has name+url only; no sameAs, no credentials/jobTitle; Organization has no sameAs; no off-site profiles declared"},
+{"sev":"Medium","item":"Article pages have 1 H2 of content; headings not question-based; weak section-level extractable answers"},
+{"sev":"Low","item":"llms.txt missing (optional, no Google ranking weight)"},
+{"sev":"Low","item":"Author pages (~100+ crawled) under 300 words; /about under 300 words"},
+{"sev":"Low","item":"Homepage H1 'Book Summaries' duplicated across paginated pages"},
+{"sev":"Info","item":"Static Hugo HTML on GitHub Pages: full SSR, content in raw HTML; Last-Modified present; Article/Book/Breadcrumb JSON-LD present"},
+{"sev":"Info","item":"Not a prompt-injection or hidden-text issue found"}],
+"assistant_visibility":{"label":"Search & Entity Grounding Check (WebSearch Proxy)","date":"2026-12-08","recheck_date":"2027-01-07","disclaimer":"Point-in-time; results vary by model, session, location.",
+"queries":[
+{"query":"passionate marriage summary Schnarch","type":"use-case","appeared":"Yes","domain_cited":"Yes","sources":["summaries.muthu.co/posts/marriage_and_relationships/passionate-marriage","goodreads","metapsychology.net","sheknows","wwnorton"],"factual_errors":"none noted"},
+{"query":"the mind of the strategist summary","type":"category","appeared":"Yes","domain_cited":"Yes","sources":["summaries.muthu.co/posts/decision_making_and_critical_thinking/the-mind-of-the-strategist","supersummary","slideshare","press.princeton.edu"],"factual_errors":"none"},
+{"query":"love must be tough summary James Dobson key ideas","type":"use-case","appeared":"Yes","domain_cited":"Yes","sources":["summaries.muthu.co/posts/marriage_and_relationships/love-must-be-tough","shortform","goodreads"],"factual_errors":"none; source ambiguity on scope (marriage vs families) is in third-party summaries"},
+{"query":"quit like a millionaire summary","type":"category","appeared":"No","domain_cited":"No","sources":["blinkist","shortform","fourminutebooks","audible","penguinrandomhouse"],"factual_errors":"n/a"},
+{"query":"summaries.muthu.co book summaries","type":"brand","appeared":"No","domain_cited":"No","sources":["ashishb.net","jamesclear.com","fourminutebooks.com","smallbiztrends"],"factual_errors":"n/a; brand/domain not resolved"}]},
+"offsite_entity":{"matrix":[],"declared_sameAs":[],"note":"No sameAs declared on site; no off-site profiles verified or invented. Brand name 'Book Summaries' is generic and collides with many sites.","fact_contradictions":[]}}
