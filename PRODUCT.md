@@ -14,7 +14,7 @@ Make book summaries easy to discover, scan and read comfortably in longer sessio
 
 ## Brand Personality
 
-Calm, clear, thoughtful. Use Crimson Text throughout the site, including headings, body text and navigation. Preserve the light theme.
+Calm, clear, thoughtful. Use Crimson Text throughout the site, including headings, body text and navigation. Preserve the established light palette and offer a quiet dark palette for reading in dim light. Follow the system color scheme until a reader chooses a theme.
 
 ## Anti-references
 

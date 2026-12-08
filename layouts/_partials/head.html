@@ -36,6 +36,8 @@
 <meta name="description" content="{{ $description }}">
 <meta name="robots" content="{{ if $noindex }}noindex, follow{{ else }}index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1{{ end }}">
 <meta name="theme-color" content="#fcfcfc">
+{{/* Apply the saved theme before styles load to avoid a light flash. */}}
+{{ with resources.Get "js/theme.js" }}<script>{{ .Content | safeJS }}</script>{{ end }}
 <link rel="canonical" href="{{ $canonical }}">
 <link rel="icon" href="{{ "logo.png" | relURL }}" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">

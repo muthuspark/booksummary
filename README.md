@@ -5,7 +5,10 @@ A Hugo site containing 830 book summaries in 15 categories, using the
 
 Live site: https://summaries.muthu.co/
 
-The site defaults to Shibui’s light theme, regardless of the system color scheme.
+The site follows the system color scheme until a reader uses the moon/sun theme
+toggle in the navigation. The toggle saves the chosen light or dark theme in the
+browser and keeps it across pages and visits. Without JavaScript, the site follows
+the system color scheme and hides the toggle. Printed pages use the light palette.
 
 ## Requirements
 

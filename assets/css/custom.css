@@ -8,7 +8,7 @@ button,input,select{font:inherit;color:var(--color-text-primary);background:var(
 .pagination{display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;margin:2rem 0}#load-more{display:block;margin:2rem auto}.category-links{margin-top:2rem}.category-directory{list-style:none;margin:1rem 0}.category-directory li{margin:1rem 0}.category-directory a{display:flex;justify-content:space-between;gap:1rem;width:100%}
 .heroimage{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;margin:2rem 0}.article-body{overflow-wrap:break-word}.article-body table{display:block;max-width:100%;overflow-x:auto}.article-body .container{max-width:100%}.article-body img{height:auto;max-width:100%}.diagram{max-width:100%;overflow:auto;margin:2rem 0}.diagram pre{white-space:pre;overflow:auto}.diagram svg{display:block;max-width:100%;height:auto;margin:auto}.related{margin-top:3rem}
 @media(max-width:600px){.catalog-controls>div{flex-basis:100%}.catalog-controls>button{width:100%}.book-card{grid-template-columns:60px minmax(0,1fr);gap:.75rem}.book-image img{width:60px;height:60px}.category-directory a{display:block}.category-directory span{display:block}}
-/* Use Shibui’s light palette, including native form controls, on every system. */
+/* Preserve Shibui’s light palette; theme overrides follow below. */
 :root{
   --font-family-base: "Crimson Text", Georgia, "Times New Roman", serif;
   --font-family-mono: var(--font-family-base);
@@ -152,7 +152,7 @@ pre, code, kbd, samp { font-family: var(--font-family-code); }
 .article-body .photo-figure img { display: block; margin: 0; }
 .article-body .photo-figure figcaption {
   margin-top: .65rem;
-  color: oklch(46% .008 65);
+  color: var(--color-text-muted);
   font-size: var(--text-secondary);
   font-weight: 400;
   line-height: 1.45;
@@ -195,3 +195,51 @@ pre, code, kbd, samp { font-family: var(--font-family-code); }
 .site-menu a { min-width: var(--target-size); justify-content: center; }
 
 @media (max-width: 600px) { .site-menu { column-gap: .5rem; } }
+
+/* Muted green neutrals keep long reading sessions calm in dim light. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg-primary: #1c1e1c;
+  --color-bg-secondary: oklch(26% .006 145);
+  --color-border: oklch(39% .008 145);
+  --color-selection-bg: oklch(40% .025 145);
+  --color-text-primary: oklch(90% .008 100);
+  --color-text-muted: oklch(74% .01 100);
+  --color-text-code: oklch(84% .012 100);
+  --control-border: oklch(62% .008 145);
+  --color-link-hover: oklch(82% .065 150);
+}
+
+/* Also follow the system preference when JavaScript is unavailable. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --color-bg-primary: #1c1e1c;
+    --color-bg-secondary: oklch(26% .006 145);
+    --color-border: oklch(39% .008 145);
+    --color-selection-bg: oklch(40% .025 145);
+    --color-text-primary: oklch(90% .008 100);
+    --color-text-muted: oklch(74% .01 100);
+    --color-text-code: oklch(84% .012 100);
+    --control-border: oklch(62% .008 145);
+    --color-link-hover: oklch(82% .065 150);
+  }
+}
+
+.site-menu { align-items: center; }
+.theme-toggle { display: inline-flex; align-items: center; justify-content: center; margin-inline-start: auto; width: var(--target-size); padding: 0; border: 0; flex-shrink: 0; }
+.theme-icon-sun, :root[data-theme="dark"] .theme-icon-moon { display: none; }
+:root[data-theme="dark"] .theme-icon-sun { display: block; }
+
+@media print {
+  :root, :root[data-theme] {
+    color-scheme: light;
+    --color-bg-primary: #fcfcfc;
+    --color-bg-secondary: #f7f7f7;
+    --color-border: #ddd;
+    --color-text-primary: #141414;
+    --color-text-muted: #4d4d4d;
+    --color-text-code: #333;
+  }
+  .theme-toggle { display: none; }
+}
