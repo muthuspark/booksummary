@@ -1,0 +1,14 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "OpenAI image_gen.imagegen (built-in), imagegen skill",
+  "use_case": "illustration-story",
+  "asset": "image.png",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/starting-small.webp",
+      "role": "style reference only"
+    }
+  ],
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: illustration-story. Asset type: square hero image for Because Internet by Gretchen McCulloch. The supplied image is a STYLE REFERENCE ONLY: match its gouache pigment, paper texture, muted palette and soft natural light. Create an entirely new subject and composition, without its student, desk or room. Show two believable adults seated at opposite ends of a quiet park bench, each holding a small phone and smiling in recognition. Between and above them float a restrained cluster of three large hand-painted speech bubbles: one containing a simple smiling face, one a waving hand, one a small friendly cat face. These symbolize how digital conversation carries expression and shared references. Keep the bubbles clearly separated with generous ivory space. A few sage foliage shapes suggest the park, no busy background. Balanced 1024 by 1024 square composition, subjects and symbols comfortably inset from edges. No letters, words, punctuation, UI text or app logos. An illustrative metaphor, not a portrait or documented event.",
+  "generated_original": "/home/leopard/.codex/generated_images/01a25a91-5ed2-7422-a5b5-d484ea4256b5/exec-76daf9f6-b2a5-4de4-9bdc-6e39ac6df1ac.png"
+}
