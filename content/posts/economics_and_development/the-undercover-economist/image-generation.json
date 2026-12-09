@@ -1,0 +1,15 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen (built-in)",
+  "use_case": "illustration-story",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: illustration-story. Asset type: square book-summary hero, 1024 by 1024 pixels. Input image 1 is a style reference only: match its gouache medium, matte pigment, warm paper texture, muted palette, soft lighting and visual density. Create a new setting and people. Subject: the economics of a scarce convenient location, inspired by Tim Harford's The Undercover Economist. One clear, believable scene: a small wood-and-sage coffee kiosk beside the arched entrance of a busy city railway station. A ceramic coffee cup and saucer sit prominently on the broad counter in the foreground; behind the counter a believable adult barista prepares coffee, with two ordinary adult commuters approaching the kiosk from the station. A quiet street and another distant cafe are visible beyond the arch, suggesting alternatives that take time to reach. Keep the coffee kiosk the clear focal point; restrained background detail, generous breathing room, balanced square composition, all important objects safely inside the edges. No diagrams, no floating objects, no visible numbers or money amounts, no readable signs, no copied reference composition. This is a conceptual illustration, not a depiction of a specific real business or person.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/spaced-review.webp",
+      "role": "Style reference only"
+    }
+  ],
+  "assets": [
+    "image.png"
+  ]
+}
