@@ -57,6 +57,8 @@ A painting can show extraordinary craft while lying about its maker. A critic ca
 
 One useful reading is that the novel tests both sides of this problem. Wyatt’s devotion to past masters cannot excuse fraud. The market’s preference for a recognized name cannot establish artistic worth. Neither craftsmanship nor public approval settles every question.
 
+Otto provides a comic example outside painting. His play draws on talk he hears at parties, yet people suspect it of plagiarism. His borrowed dialogue extends the question of originality into ordinary speech. The contrast is useful: Wyatt copies old artistic methods with great care, while Otto turns social chatter into a claim to authorship. [Paul Maliszewski’s account](https://www.wilsonquarterly.com/quarterly/two-faces-globalization/last-words-william-gaddis) describes the play and its reception within the novel.
+
 ### Faith persists inside doubt
 
 Religion supplies more than a background that modern characters have outgrown. Gaddis described the book as a pilgrimage toward salvation in his [Paris Review interview](https://www.theparisreview.org/interviews/2577/the-art-of-fiction-no-101-william-gaddis). He connected it with Faust and with the earlier *Recognitions* attributed to Clement of Rome.
@@ -83,6 +85,8 @@ For a first reading, follow the main relationships before trying to identify eve
 
 This is a suggested reading approach, not advice from Gaddis. It suits a novel whose patterns often become visible through repetition. The book rewards attention to failures of recognition as much as moments of insight.
 
+For help with specific references, Steven Moore’s *A Reader’s Guide to William Gaddis’s “The Recognitions”* provides chapter summaries and detailed annotations. [EBSCO’s bibliography](https://www.ebsco.com/research-starters/literature-and-writing/recognitions-william-gaddis/) describes the revised edition. Use summaries to recover the main action and annotations to investigate an unfamiliar reference. On a first reading, consult them after a scene if stopping repeatedly makes it hard to follow the conversation. The guide explains details; it does not replace your judgment about the novel’s meaning.
+
 ## Sources
 
 - [New York Review Books: The Recognitions](https://www.nyrb.com/products/the-recognitions) — publisher’s account of the premise and publication history.
@@ -91,4 +95,5 @@ This is a suggested reading approach, not advice from Gaddis. It suits a novel w
 - [Chris Via, Splice: review of The Recognitions](https://www.thisissplice.co.uk/with-high-regard-though-seldom-played/) — Wyatt’s artistic training, the forgery scheme, and his later journey.
 - [eNotes: The Recognitions characters](https://www.enotes.com/topics/recognitions/characters) — character relationships and Wyatt’s later journey.
 - [Nasrullah Mambrol: Analysis of William Gaddis’s Novels](https://literariness.org/2018/06/02/analysis-of-william-gaddiss-novels/) — character parallels, themes, and narrative form.
-- [Paul Maliszewski, The Wilson Quarterly: Last Words of William Gaddis](https://www.wilsonquarterly.com/quarterly/two-faces-globalization/last-words-william-gaddis) — Stanley’s final performance and the fate of his music.
+- [Paul Maliszewski, The Wilson Quarterly: Last Words of William Gaddis](https://www.wilsonquarterly.com/quarterly/two-faces-globalization/last-words-william-gaddis) — Otto’s borrowed dialogue, Stanley’s final performance, and the fate of his music.
+- [EBSCO: The Recognitions by William Gaddis](https://www.ebsco.com/research-starters/literature-and-writing/recognitions-william-gaddis/) — bibliography describing Steven Moore’s reader’s guide and its annotations.

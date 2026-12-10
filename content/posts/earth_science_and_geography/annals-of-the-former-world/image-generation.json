@@ -1,0 +1,14 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen",
+  "mode": "built-in image generation",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: illustration-story. Asset type: square hero image for Annals of the Former World by John McPhee. Input image 1 is a STYLE REFERENCE ONLY: match its gouache medium, warm paper texture, muted palette, soft light and restrained detail; do not reproduce its people, objects, panels or setting. Create a new balanced square landscape composition showing a quiet American road curving beside a large exposed roadcut. The roadcut is the clear focal point: warm ochre and brown sedimentary bands, gently folded and then truncated by a weathered upper surface, making the hidden history of a landscape visible. A small ordinary adult field geologist, viewed from behind at a safe distance off the road, studies the rock with a plain notebook. The adult is an anonymous illustrative person, not John McPhee or any identifiable geologist. Low sage shrubs and distant subdued mountain ridges frame the scene. Keep the road empty of traffic and all elements comfortably within the square. This is a conceptual field-geology scene, not a diagram, literal measured section, map, or documented location. Avoid fossils drawn as large cartoon shells, lava, floating strata, inset panels, labels or arrows. Finished PNG, square, at least 1024 by 1024 pixels.",
+  "reference_images": [
+    {
+      "path": "/home/leopard/development/blogs/booksummary/content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/spaced-review.webp",
+      "role": "Style reference only; inspected before generation."
+    }
+  ],
+  "asset": "image.png",
+  "generated_file": "/home/leopard/.codex/generated_images/01a25e00-47b1-7b42-bf5c-32937aea6d28/exec-4051f093-8c82-4901-adee-bceeddb79b9b.png"
+}
