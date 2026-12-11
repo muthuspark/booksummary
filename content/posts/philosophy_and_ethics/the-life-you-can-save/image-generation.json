@@ -1,0 +1,15 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen",
+  "mode": "built-in generation",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: illustration-story. Asset type: square book-summary hero, 1024 by 1024 or larger. Input image: starting-small.webp is a style reference only; match its warm matte gouache, restrained pencil, paper texture, soft lighting and density. Create a completely new outdoor scene. Subject: a quiet visual metaphor for Peter Singer's shallow-pond thought experiment. A believable adult in ordinary olive trousers and an ochre shirt stands safely in a shallow park pond, holding a small rescued child securely against their chest, with two arms anatomically clear. Both are calm and unharmed. The child's simple ivory clothing is fully intact. Water reaches only the adult's lower shins. A pair of dark brown shoes rests visibly on the grassy bank in the foreground, suggesting that material comforts matter less than another person's life. Soft sage reeds, a simple park path, and warm ivory sky. One clear central scene, no panels, no decorative symbols. Balanced square composition with broad breathing room and key subjects away from edges. Treat this as an imagined philosophical example, not a documented event or a portrait. No distress, dangerous deep water, medical equipment, lettering, or logos.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/starting-small.webp",
+      "role": "Style reference only"
+    }
+  ],
+  "assets": [
+    "image.png"
+  ]
+}

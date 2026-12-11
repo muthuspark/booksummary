@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **921**.
+Total books summarized: **922**.
 
-Books planned: **25**. Total tracked: **946**.
+Books planned: **24**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (25)
+## Books to Summarize (24)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -985,7 +985,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 
 - [x] [Justice: What's the Right Thing to Do? by Michael J. Sandel](content/posts/philosophy_and_ethics/justice-what-s-the-right-thing-to-do/index.md)
 - [x] [The Ethics of Ambiguity by Simone de Beauvoir](content/posts/philosophy_and_ethics/the-ethics-of-ambiguity/index.md)
-- [ ] The Life You Can Save by Peter Singer
+- [x] [The Life You Can Save by Peter Singer](content/posts/philosophy_and_ethics/the-life-you-can-save/index.md)
 - [ ] The Problems of Philosophy by Bertrand Russell
 - [ ] What Does It All Mean? by Thomas Nagel
 
