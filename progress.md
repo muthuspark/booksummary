@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **922**.
+Total books summarized: **923**.
 
-Books planned: **24**. Total tracked: **946**.
+Books planned: **23**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (24)
+## Books to Summarize (23)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -898,7 +898,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 - [x] [Seven Brief Lessons on Physics by Carlo Rovelli](content/posts/physics_and_chemistry/seven-brief-lessons-on-physics/index.md)
 - [x] [Six Easy Pieces by Richard P. Feynman](content/posts/physics_and_chemistry/six-easy-pieces/index.md)
 - [x] [Stuff Matters by Mark Miodownik](content/posts/physics_and_chemistry/stuff-matters/index.md)
-- [ ] The Disappearing Spoon by Sam Kean
+- [x] [The Disappearing Spoon by Sam Kean](content/posts/physics_and_chemistry/the-disappearing-spoon/index.md)
 - [x] [The Elegant Universe by Brian Greene](content/posts/physics_and_chemistry/the-elegant-universe/index.md)
 
 ### Biology and Evolution (5)
