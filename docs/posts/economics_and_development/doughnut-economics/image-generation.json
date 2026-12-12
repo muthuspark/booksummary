@@ -1,0 +1,15 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen (built-in)",
+  "use_case": "illustration-story",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: illustration-story. Asset type: square book-summary hero, 1024 by 1024 pixels. Input image: the supplied spaced-review.webp is a style reference only; match its gouache medium, warm paper, soft light and restrained detail. Create a completely new subject and composition for Doughnut Economics by Kate Raworth. Show an elevated, gently angled view of a small circular neighborhood garden, with a clear broad ring of thriving green land around an open warm-ivory circular center. On the broad ring, arrange a few modest homes, a vegetable garden, trees, a small repair workshop with an open doorway, and a path connecting them. Keep the central opening empty and clearly visible; the ring is a visual metaphor for meeting human needs within ecological limits, not a pastry or a quantitative scientific diagram. Around the ring leave ample ivory paper, with a quiet hint of a stream and woodland near its outside edge. One clear focal point: the inhabited green ring. No pie wedges, arrows, graphs, labels, numbers, food doughnut, globe, industrial dystopia, or tiny crowds. Forms must read at thumbnail size. Balanced square composition with all important forms safely inside the edges. This is a conceptual illustration, not a real place or documented event.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/spaced-review.webp",
+      "role": "Style reference only; inspected before generation and supplied to the tool."
+    }
+  ],
+  "asset": "image.png",
+  "concept": "An imagined circular neighborhood, not a real development or measured model.",
+  "generation_output": "/home/leopard/.codex/generated_images/01a2684d-0047-70b3-a516-7423d8b2a313/exec-67264171-5e9f-401e-9fa0-264ec67bfbad.png"
+}

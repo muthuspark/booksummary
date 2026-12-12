@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **923**.
+Total books summarized: **924**.
 
-Books planned: **23**. Total tracked: **946**.
+Books planned: **22**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (23)
+## Books to Summarize (22)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -959,7 +959,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 
 ### Economics and Development (5)
 
-- [ ] Doughnut Economics by Kate Raworth
+- [x] [Doughnut Economics by Kate Raworth](content/posts/economics_and_development/doughnut-economics/index.md)
 - [ ] Poor Economics by Abhijit V. Banerjee and Esther Duflo
 - [x] [The Undercover Economist by Tim Harford](content/posts/economics_and_development/the-undercover-economist/index.md)
 - [x] [The Worldly Philosophers by Robert L. Heilbroner](content/posts/economics_and_development/the-worldly-philosophers/index.md)
