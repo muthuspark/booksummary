@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **926**.
+Total books summarized: **927**.
 
-Books planned: **20**. Total tracked: **946**.
+Books planned: **19**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (20)
+## Books to Summarize (19)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -987,7 +987,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 - [x] [The Ethics of Ambiguity by Simone de Beauvoir](content/posts/philosophy_and_ethics/the-ethics-of-ambiguity/index.md)
 - [x] [The Life You Can Save by Peter Singer](content/posts/philosophy_and_ethics/the-life-you-can-save/index.md)
 - [ ] The Problems of Philosophy by Bertrand Russell
-- [ ] What Does It All Mean? by Thomas Nagel
+- [x] [What Does It All Mean? by Thomas Nagel](content/posts/philosophy_and_ethics/what-does-it-all-mean/index.md)
 
 ### Language and Linguistics (5)
 

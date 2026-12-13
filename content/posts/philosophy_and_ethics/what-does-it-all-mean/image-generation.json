@@ -1,0 +1,18 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "OpenAI built-in image_gen.imagegen",
+  "mode": "generate with style reference",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: illustration-story. Asset type: square hero illustration, at least 1024 by 1024 pixels, for a summary of Thomas Nagel's What Does It All Mean? Input image 1 is a STYLE REFERENCE ONLY: match its gouache medium, matte paper, muted sage and ochre palette, soft daylight, and visual density. Create an entirely new subject and setting. Scene: two ordinary adults stand on opposite sides of a low stone garden wall in a quiet courtyard, each pausing to notice the same small olive tree growing between them. One person has a warm ochre cardigan and the other a sage jacket. Show the two adults in profile or three-quarter view, thoughtfully looking toward the tree, with natural relaxed arms. Let each person's soft shadow fall in a different direction across the warm ivory paving, as a gentle visual metaphor for a shared world and different personal perspectives. Keep the tree and people clearly readable, with a little open sky and an uncluttered background. This is an imagined conceptual scene about other minds, shared reality, and philosophical reflection, not an episode from the book and not a portrait of Nagel. Balanced square composition, simple recognizable forms, important subjects well inside the crop. No floating brains, diagrams, question marks, supernatural imagery, or lettering.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/starting-small.webp",
+      "role": "style reference only; inspected before generation"
+    }
+  ],
+  "assets": [
+    {
+      "filename": "image.png",
+      "description": "Two adults contemplate a shared olive tree in a quiet courtyard; an imagined metaphor for shared reality and different personal perspectives."
+    }
+  ]
+}
