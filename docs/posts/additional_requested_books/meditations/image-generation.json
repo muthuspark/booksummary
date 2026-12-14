@@ -1,0 +1,14 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "OpenAI built-in image_gen.imagegen",
+  "use_case": "historical-scene",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: historical-scene. Asset type: square hero illustration for Meditations by Marcus Aurelius, at least 1024 by 1024 pixels. Input image: starting-small.webp is a style reference only; match its gouache medium, muted palette, soft light, paper texture and visual density, not its student or desk scene. Create a new, quiet visual metaphor for steady judgment amid change: a simple, weathered stone bench on a Roman garden terrace beside a broad flowing river. On the bench rests an open ancient wooden wax writing tablet with a slender stylus; its surface has no readable markings. A modest olive branch extends into the scene; a few ochre leaves drift downstream. The distant landscape and river feel open and calm, with subtle ripples suggesting constant movement. No people, statues, crowns, weapons, modern notebooks, or modern objects. The tablet and river are the clear focal elements, with generous breathing room and important objects away from the edges. Historically plausible materials. This is a conceptual illustration, not a reconstruction of a documented event.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/starting-small.webp",
+      "role": "Style reference only; inspected before generation."
+    }
+  ],
+  "asset": "image.png",
+  "concept": "Conceptual illustration of Stoic reflection and change; not a documented event or author's portrait."
+}
