@@ -1,0 +1,12 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: stylized-concept. Asset type: square hero illustration for The Problems of Philosophy by Bertrand Russell. Input image 1 is a style reference only: match its gouache medium, quiet palette, warm paper, natural light and visual density; do not copy its person, desk, or setting. Create a new, single scene centered on an ordinary small rectangular wooden dining table standing alone in a quiet sage-walled room, seen obliquely so its rectangular top appears as a trapezoid. Soft daylight from a simple window makes one part of its brown surface warm ochre and another part muted darker brown, with a restrained pale reflection along the grain. The table and its changing appearance are the focal point, evoking Russell's distinction between appearance and reality. A simple empty chair at the side suggests a possible observer, but include no people. Balanced square composition, table fully visible with believable four-leg construction, ample uncluttered ivory floor around it. No diagrams, inset panels, ghost objects, symbols, lettering, or decorative props. This is a conceptual illustration, not a recreation of Russell's actual room.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/spaced-review.webp",
+      "role": "style reference only"
+    }
+  ],
+  "output": "image.png"
+}
