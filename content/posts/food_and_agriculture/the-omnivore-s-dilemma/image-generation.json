@@ -1,0 +1,14 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen (built-in)",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: illustration-story. Asset type: square hero illustration for The Omnivore's Dilemma by Michael Pollan. Input image 1 is a style reference only: match its gouache pigment, pencil details, ivory paper texture, soft light, and restrained visual density; do not copy its person or desk. Create a new conceptual landscape, viewed slightly from above: a plain ivory dinner plate on a small wooden outdoor table anchors the foreground. Beyond it a single landscape gently connects an ochre cornfield and modest distant grain silo on the left, a green pasture with one cow and a few chickens in the middle, and a quiet woodland with a small cluster of mushrooms at a tree's base on the right. These represent food origins rather than a literal farm visit. A few recognizable vegetables on the plate connect the meal to the land. Keep the composition unified, spacious and simple, with no borders or arrows, no people, no packaged products, no text. Balanced square composition, at least 1024 by 1024 pixels, with important forms away from edges.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/starting-small.webp",
+      "role": "Style reference only; inspected before generation"
+    }
+  ],
+  "assets": [
+    "image.png"
+  ]
+}
