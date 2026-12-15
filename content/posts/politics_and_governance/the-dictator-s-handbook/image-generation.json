@@ -1,0 +1,13 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen",
+  "use_case": "illustration-story",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\n\nUse case: illustration-story. Asset type: square hero image, at least 1024 by 1024 pixels, for The Dictator's Handbook by Bruce Bueno de Mesquita and Alastair Smith. The supplied reference image is a STYLE REFERENCE ONLY: match its gouache medium, soft lighting, paper texture, muted warm palette and moderate detail, without repeating its people, desk, triptych or setting. Create a new single-scene visual metaphor of political dependence: a plain elevated wooden chair supported by three sturdy wooden legs, each leg steadied by the hands of a different ordinary adult standing around the chair. The chair is empty. A larger group of adult citizens stands farther back in a quiet civic courtyard, softly simplified but recognizable, showing that a few supporters hold up authority while the larger public is farther from it. Balanced square composition, all main figures and chair comfortably inside the frame. Natural adult anatomy, calm serious expressions, modest ordinary clothing in sage, ivory and ochre. No real people, national flags, weapons, crowns, readable writing, or historical event. Keep the scene visually simple and dignified, with ample ivory breathing room.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/spaced-review.webp",
+      "role": "style reference only"
+    }
+  ],
+  "asset": "image.png"
+}

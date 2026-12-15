@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **929**.
+Total books summarized: **930**.
 
-Books planned: **17**. Total tracked: **946**.
+Books planned: **16**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (17)
+## Books to Summarize (16)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -969,7 +969,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 
 - [x] [How Democracies Die by Steven Levitsky and Daniel Ziblatt](content/posts/politics_and_governance/how-democracies-die/index.md)
 - [x] [Seeing Like a State by James C. Scott](content/posts/politics_and_governance/seeing-like-a-state/index.md)
-- [ ] The Dictator's Handbook by Bruce Bueno de Mesquita and Alastair Smith
+- [x] [The Dictator's Handbook by Bruce Bueno de Mesquita and Alastair Smith](content/posts/politics_and_governance/the-dictator-s-handbook/index.md)
 - [x] [The Narrow Corridor by Daron Acemoglu and James A. Robinson](content/posts/politics_and_governance/the-narrow-corridor/index.md)
 - [x] [The Origins of Political Order by Francis Fukuyama](content/posts/politics_and_governance/the-origins-of-political-order/index.md)
 
