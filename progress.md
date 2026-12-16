@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **931**.
+Total books summarized: **932**.
 
-Books planned: **15**. Total tracked: **946**.
+Books planned: **14**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (15)
+## Books to Summarize (14)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -905,7 +905,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 
 - [x] [I Contain Multitudes by Ed Yong](content/posts/biology_and_evolution/i-contain-multitudes/index.md)
 - [x] [The Selfish Gene by Richard Dawkins](content/posts/biology_and_evolution/the-selfish-gene/index.md)
-- [ ] The Song of the Cell by Siddhartha Mukherjee
+- [x] [The Song of the Cell by Siddhartha Mukherjee](content/posts/biology_and_evolution/the-song-of-the-cell/index.md)
 - [x] [The Tangled Tree by David Quammen](content/posts/biology_and_evolution/the-tangled-tree/index.md)
 - [x] [Your Inner Fish by Neil Shubin](content/posts/biology_and_evolution/your-inner-fish/index.md)
 
