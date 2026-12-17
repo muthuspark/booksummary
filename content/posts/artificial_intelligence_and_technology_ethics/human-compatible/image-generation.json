@@ -1,0 +1,12 @@
+{
+  "style_identifier": "warm-gouache-v1",
+  "tool": "image_gen.imagegen",
+  "prompt": "Create a finished illustration for a public book-summary library for adult readers. Use a calm, contemporary illustrated-book style: hand-painted gouache, soft matte pigment, restrained pencil details, and a subtle warm ivory paper texture. Use a consistent palette of muted sage and olive green, warm ochre, natural wood brown, and warm ivory, with dark brown or charcoal details. Keep saturation restrained and lighting soft and natural. Give the scene generous breathing room, a clear focal point, and simple, recognizable forms that remain readable on a phone. When people are relevant, depict believable adults with natural proportions, respectful expressions, and ordinary clothing. Use the same medium, palette, texture, and level of detail across the illustration. Avoid photorealism, glossy 3D, neon colors, cinematic effects, heavy black outlines, childish clipart, ornamental clutter, and a different art style in each panel. No readable text, captions, logos, watermarks, fake book covers, or invented author portraits. Keep all explanations and essential labels outside the generated image.\nUse case: stylized-concept. Asset type: square book-summary hero, 1024 by 1024. Reference image role: style only; match the supplied starting-small.webp medium, pigment, palette and quiet natural light, but use a new subject and setting. Illustrate human guidance and a machine willing to pause: in a simple sunlit community garden, an adult gardener in ordinary ochre clothing holds up an open palm to a modest sage-colored wheeled garden robot. The robot has stopped beside a flowering plant, its small pruning tool lowered safely, leaving the plant untouched. The adult gestures toward the plant with the other hand. Clear readable silhouettes, natural anatomy, sparse ivory background and garden beds, balanced square composition, generous margins. This is a conceptual illustration, not a documented event. No desk, no humanoid face, no glowing screens, no threatening imagery.",
+  "reference_images": [
+    {
+      "path": "content/posts/decision_making_and_critical_thinking/a-mind-for-numbers/starting-small.webp",
+      "role": "style reference only"
+    }
+  ],
+  "asset": "image.png"
+}

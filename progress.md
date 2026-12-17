@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **933**.
+Total books summarized: **934**.
 
-Books planned: **13**. Total tracked: **946**.
+Books planned: **12**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (13)
+## Books to Summarize (12)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -945,7 +945,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 
 - [x] [Artificial Intelligence: A Guide for Thinking Humans by Melanie Mitchell](content/posts/artificial_intelligence_and_technology_ethics/artificial-intelligence-a-guide-for-thinking-humans/index.md)
 - [x] [Atlas of AI by Kate Crawford](content/posts/artificial_intelligence_and_technology_ethics/atlas-of-ai/index.md)
-- [ ] Human Compatible by Stuart Russell
+- [x] [Human Compatible by Stuart Russell](content/posts/artificial_intelligence_and_technology_ethics/human-compatible/index.md)
 - [ ] The Alignment Problem by Brian Christian
 - [x] [Weapons of Math Destruction by Cathy O'Neil](content/posts/artificial_intelligence_and_technology_ethics/weapons-of-math-destruction/index.md)
 
