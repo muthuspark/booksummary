@@ -13,6 +13,8 @@ Richards J. Heuer Jr.'s *Psychology of Intelligence Analysis* explains why capab
 
 Published by the CIA's Center for the Study of Intelligence in 1999, the book draws on articles Heuer wrote for internal use during 1978–86. It applies cognitive psychology to judgments made with incomplete and unclear information. It is an account of analytical reasoning, rather than a guide to collecting secrets.
 
+Heuer brought experience in both intelligence operations and analysis to this question. The book's introduction describes his move to the CIA's Directorate of Intelligence in 1975 after 24 years in its Directorate of Operations.
+
 The central lesson is practical: make assumptions visible, compare alternative explanations, and test what would make a judgment wrong. Knowing the names of biases does not by itself remove their effects. Heuer offers methods for examining reasoning so that other people can challenge it. The [CIA provides the complete book as a PDF](https://www.cia.gov/resources/csi/static/Psychology-of-Intelligence-Analysis.pdf).
 
 ## Mental models help us think—and can trap us
@@ -78,6 +80,14 @@ The value of the comparison is that it guides the next check. Rather than collec
 
 Do not turn the table into a vote count. Many weak observations should not automatically outweigh one reliable contradiction. Nor does an empty cell establish that an explanation is false. Missing evidence matters only when there was a good reason to expect it and a reasonable chance of observing it.
 
+## Make uncertainty clear to the reader
+
+Comparing explanations is only part of the task. Readers must also understand how uncertain the conclusion is. In chapter 12, Heuer warns that words such as “possible” and “probable” can mean different things to different people. Apparent agreement on a sentence can hide disagreement about the chance of an event.
+
+He recommends numerical probabilities or odds to make judgments clearer. These express an analyst's degree of belief; they need not come from measured frequencies. A number makes the estimate more explicit, but does not make its evidence stronger. See [chapter 12 in the CIA's complete book](https://www.cia.gov/resources/csi/static/Psychology-of-Intelligence-Analysis.pdf#page=179).
+
+For the delivery example, a practical application is to name the event and time period before discussing its likelihood: will the next confirmed order arrive late? Keep that forecast separate from uncertainty about why past orders were late. This is an illustrative application, not a case from the book.
+
 ## Learn without rewriting the past
 
 Heuer also examines hindsight bias. Once people know an outcome, it can seem more predictable than it was. Analysts may remember their forecasts as more accurate than they were. Reviewers may judge that warning signs should have been obvious.
@@ -96,7 +106,7 @@ These methods support judgment; they do not guarantee correct predictions. The b
 
 ## Sources
 
-- [CIA: complete book, 1999](https://www.cia.gov/resources/csi/static/Psychology-of-Intelligence-Analysis.pdf) — title, author, preface, publication details, and original text.
+- [CIA: complete book, 1999](https://www.cia.gov/resources/csi/static/Psychology-of-Intelligence-Analysis.pdf) — title, author, preface, publication details, and original text; also the introduction on Heuer's background and chapter 12 on communicating probability.
 - [Archived chapter 2: Perception](https://all.net/journal/deception/ciabook2/www.cia.gov/csi/books/19104/art5.html) and [chapter 5: Do You Really Need More Information?](https://all.net/journal/deception/ciabook2/www.cia.gov/csi/books/19104/art8.html) — mental models, information, and confidence.
 - [Archived chapter 6: Keeping an Open Mind](https://all.net/journal/deception/ciabook2/www.cia.gov/csi/books/19104/art9.html) and [chapter 8: Analysis of Competing Hypotheses](https://all.net/journal/deception/ciabook2/www.cia.gov/csi/books/19104/art11.html) — alternative perspectives and the ACH procedure.
 - [Archived chapter 13: Hindsight Biases](https://all.net/journal/deception/ciabook2/www.cia.gov/csi/books/19104/art16.html) — difficulties in evaluating past judgments. The chapter links above are mirrors of the original CIA text hosted by All.net.

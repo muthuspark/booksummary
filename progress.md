@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **935**.
+Total books summarized: **936**.
 
-Books planned: **11**. Total tracked: **946**.
+Books planned: **10**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (11)
+## Books to Summarize (10)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -1041,7 +1041,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 
 - [x] [Just Mercy by Bryan Stevenson](content/posts/law_and_justice/just-mercy/index.md)
 - [x] [The Color of Law by Richard Rothstein](content/posts/law_and_justice/the-color-of-law/index.md)
-- [ ] The New Jim Crow by Michelle Alexander
+- [x] [The New Jim Crow by Michelle Alexander](content/posts/law_and_justice/the-new-jim-crow/index.md)
 - [x] [The Nine by Jeffrey Toobin](content/posts/law_and_justice/the-nine/index.md)
 - [x] [The Rule of Law by Tom Bingham](content/posts/law_and_justice/the-rule-of-law/index.md)
 
