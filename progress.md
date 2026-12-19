@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **938**.
+Total books summarized: **939**.
 
-Books planned: **8**. Total tracked: **946**.
+Books planned: **7**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (8)
+## Books to Summarize (7)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -1056,7 +1056,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 - [x] [The Bed of Procrustes by Nassim Nicholas Taleb](content/posts/additional_requested_books/the-bed-of-procrustes/index.md)
 - [x] [The Beginning of Infinity by David Deutsch](content/posts/additional_requested_books/the-beginning-of-infinity/index.md)
 - [x] [The Denial of Death by Ernest Becker](content/posts/additional_requested_books/the-denial-of-death/index.md)
-- [ ] The Essays of Montaigne by Michel de Montaigne
+- [x] [The Essays of Montaigne by Michel de Montaigne](content/posts/additional_requested_books/the-essays-of-montaigne/index.md)
 - [ ] The Lessons of History by Will and Ariel Durant
 - [x] [The Most Important Thing by Howard Marks](content/posts/additional_requested_books/the-most-important-thing/index.md)
 - [x] [The Nicomachean Ethics by Aristotle](content/posts/additional_requested_books/the-nicomachean-ethics/index.md)
