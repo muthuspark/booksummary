@@ -1,8 +1,8 @@
 # Summary Progress
 
-Total books summarized: **942**.
+Total books summarized: **943**.
 
-Books planned: **4**. Total tracked: **946**.
+Books planned: **3**. Total tracked: **946**.
 
 Completed summaries in `content/posts/`, grouped by category and sorted alphabetically. Each title links to its summary.
 
@@ -881,7 +881,7 @@ Completed summaries in `content/posts/`, grouped by category and sorted alphabet
 - [x] [You Need a Budget by Jesse Mecham](content/posts/wealth_and_finance/you-need-a-budget/index.md)
 - [x] [Your Money or Your Life by Vicki Robin and Joe Dominguez](content/posts/wealth_and_finance/your-money-or-your-life/index.md)
 
-## Books to Summarize (4)
+## Books to Summarize (3)
 
 Planned summaries across 20 additional fields, plus additional requested books. Leave each book unchecked until its summary is complete.
 
@@ -921,7 +921,7 @@ Planned summaries across 20 additional fields, plus additional requested books. 
 
 - [x] [Braiding Sweetgrass by Robin Wall Kimmerer](content/posts/environment_and_ecology/braiding-sweetgrass/index.md)
 - [x] [Silent Spring by Rachel Carson](content/posts/environment_and_ecology/silent-spring/index.md)
-- [ ] The Hidden Life of Trees by Peter Wohlleben
+- [x] [The Hidden Life of Trees by Peter Wohlleben](content/posts/environment_and_ecology/the-hidden-life-of-trees/index.md)
 - [x] [The Sixth Extinction by Elizabeth Kolbert](content/posts/environment_and_ecology/the-sixth-extinction/index.md)
 - [x] [Under a White Sky by Elizabeth Kolbert](content/posts/environment_and_ecology/under-a-white-sky/index.md)
 
